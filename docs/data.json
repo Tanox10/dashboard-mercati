@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-11-27T17:17:52.067341Z",
+  "aggiornato_il": "2026-11-28T16:01:28.930205Z",
   "sentiment": {
     "punteggio": 75.6,
     "semaforo": "verde",
@@ -12,7 +12,7 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49275.6,
+      "prezzo": 49276.0,
       "variazione_1g_pct": 1.89,
       "variazione_1m_pct": -1.1,
       "variazione_1a_pct": 14.01,
@@ -21,10 +21,10 @@
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7278.78,
-      "variazione_1g_pct": 1.34,
-      "variazione_1m_pct": -6.01,
-      "variazione_1a_pct": 6.84,
+      "prezzo": 7297.49,
+      "variazione_1g_pct": 1.6,
+      "variazione_1m_pct": -5.77,
+      "variazione_1a_pct": 7.12,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
@@ -39,19 +39,19 @@
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 196.88,
-      "variazione_1g_pct": 1.2,
-      "variazione_1m_pct": -5.38,
-      "variazione_1a_pct": 8.16,
+      "prezzo": 197.66,
+      "variazione_1g_pct": 1.6,
+      "variazione_1m_pct": -5.0,
+      "variazione_1a_pct": 8.59,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 24.65,
-      "variazione_1g_pct": -8.02,
-      "variazione_1m_pct": 45.77,
-      "variazione_1a_pct": 43.4,
+      "prezzo": 23.81,
+      "variazione_1g_pct": -11.16,
+      "variazione_1m_pct": 40.8,
+      "variazione_1a_pct": 38.51,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -61,10 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-11-25",
-      "valore": 0.24,
-      "valore_anno_fa": 0.58,
-      "variazione": -0.34
+      "data": "2026-11-27",
+      "valore": 0.25,
+      "valore_anno_fa": 0.55,
+      "variazione": -0.3
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -115,7 +115,7 @@
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse, Milano (+1,9%) guida la ripresa in Europa. A Wall Street Anthropic torna sopra prezzo Ipo",
+      "titolo": "Borse, il Nasdaq rialza la testa. Anthropic (+11%) torna sopra il prezzo Ipo",
       "link": "https://www.ilsole24ore.com/art/volano-borse-cinesi-shanghai-32percento-shenzhen-63percento-AJro4PUC"
     },
     {
@@ -135,28 +135,23 @@
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Borsa: Tokyo, apertura in aumento (+0,39%)",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/27/borsa-tokyo-apertura-in-aumento-039_3695bcbd-aa6a-4e1e-a07c-320e3ff6c559.html"
+      "titolo": "Da Monorchio a Tardelli, al via celebrazioni per 25 anni di passaggio all'euro",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/28/da-monorchio-a-tardelli-al-via-celebrazioni-per-25-anni-di-passaggio-alleuro_4197b7e2-c457-4397-8462-671f89aae8df.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Accordo per De Cos alla Bce, ma è muro contro muro sul bilancio Ue",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/26/accordo-per-de-cos-alla-bce-ma-e-muro-contro-muro-sul-bilancio_b89e1430-4300-482f-9508-c475065af9d8.html"
+      "titolo": "Pirelli e Abet Hts, dall'accordo sulle tecnologie all'ipotesi quota di minoranza",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/28/pirelli-e-abet-hts-dallaccordo-sulle-tecnologie-allipotesi-quota-di-minoranza_8dad0a92-9125-4701-9ca3-3d4cc63d6531.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Orsini, sul Superbonus rassicurazioni da Giorgetti che si torna a quello che era",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/26/orsini-sul-superbonus-rassicurazioni-da-giorgetti-che-si-torna-a-quello-che-era_8ab951a9-3a97-41dd-834a-148819d03ba7.html"
+      "titolo": "Premio EY, Giuseppe Lavazza è l'imprenditore dell'anno",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/28/premio-ey-giuseppe-lavazza-e-limprenditore-dellanno_1b9f82e5-00ba-4389-853b-91cabbaf97c1.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Adyen, cresce uso agenti Ai per e-commerce, sistema pagamenti e banche si adeguino",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/26/adyen-cresce-uso-agenti-ai-per-e-commerce-sistema-pagamenti-e-banche-si-adeguino_29e4231f-4d81-4903-9aec-210a263c41b1.html"
-    },
-    {
-      "fonte": "ANSA Economia",
-      "titolo": "Jindal rilancia sull'ex Ilva, gli investimenti salgono a 7,5 miliardi",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/26/jindal-rilancia-sullex-ilva-gli-investimenti-salgono-a-75-miliardi_788dba04-7995-40f9-8e2b-a59723e1bde1.html"
+      "titolo": "First Cisl, corrono i tassi sul credito al consumo, oltre la media euro",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/28/first-cisl-corrono-i-tassi-sul-credito-al-consumo-oltre-la-media-euro_cbcc967c-ea68-48d0-86bf-9eebc9a6bd01.html"
     }
   ]
 }
