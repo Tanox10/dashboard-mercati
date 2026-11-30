@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-11-29T16:03:41.615509Z",
+  "aggiornato_il": "2026-11-30T20:00:44.816015Z",
   "sentiment": {
     "punteggio": 75.6,
     "semaforo": "verde",
@@ -12,46 +12,46 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49276.0,
-      "variazione_1g_pct": 1.89,
-      "variazione_1m_pct": -1.1,
-      "variazione_1a_pct": 14.01,
+      "prezzo": 49294.36,
+      "variazione_1g_pct": 0.04,
+      "variazione_1m_pct": -0.42,
+      "variazione_1a_pct": 13.69,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7297.49,
-      "variazione_1g_pct": 1.6,
-      "variazione_1m_pct": -5.77,
-      "variazione_1a_pct": 7.12,
+      "prezzo": 7350.3,
+      "variazione_1g_pct": 0.72,
+      "variazione_1m_pct": -3.03,
+      "variazione_1a_pct": 7.32,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 643.85,
-      "variazione_1g_pct": 1.08,
-      "variazione_1m_pct": -0.05,
-      "variazione_1a_pct": 11.97,
+      "prezzo": 643.92,
+      "variazione_1g_pct": 0.01,
+      "variazione_1m_pct": -0.44,
+      "variazione_1a_pct": 11.71,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 197.66,
-      "variazione_1g_pct": 1.6,
-      "variazione_1m_pct": -5.0,
-      "variazione_1a_pct": 8.59,
+      "prezzo": 198.41,
+      "variazione_1g_pct": 0.38,
+      "variazione_1m_pct": -3.04,
+      "variazione_1a_pct": 8.46,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 23.81,
-      "variazione_1g_pct": -11.16,
-      "variazione_1m_pct": 40.8,
-      "variazione_1a_pct": 38.51,
+      "prezzo": 22.08,
+      "variazione_1g_pct": -7.27,
+      "variazione_1m_pct": 13.7,
+      "variazione_1a_pct": 35.05,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -135,18 +135,28 @@
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html"
+      "titolo": "Selex, per il 2027 obiettivo 24,5 miliardi di ricavi, investimenti per 700 milioni",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/selex-per-il-2027-obiettivo-245-miliardi-di-ricavi-investimenti-per-700_647c72a6-e362-458b-bfce-5d14fc8a1dcd.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Sindacati base proclamano sciopero generale il 4 dicembre",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_50c79259-b7c8-4e3f-a828-e138f8c72af4.html"
+      "titolo": "Bce, norma sul Superbonus aumenta l'incertezza giuridica, rischio contenziosi",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/bce-norma-sul-superbonus-aumenta-lincertezza-giuridica-rischio-contenziosi_9e6097f7-1f51-4e08-b3b4-3d2e718cdeb8.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Da dicembre è possibile cambiare il fornitore elettrico con procedura rapida",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/28/da-dicembre-e-possibile-cambiare-il-fornitore-elettrico-con-procedura-rapida_a62941c5-8f60-4842-a7c1-cbaf6db85c56.html"
+      "titolo": "Bce: 'Il prelievo straordinario sulle banche va separato dal risanamento di bilancio'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/bce-il-prelievo-straordinario-sulle-banche-va-separato-dal-risanamento-di-bilancio_f5d8852a-2e3c-46a8-9016-396c884d7c61.html"
+    },
+    {
+      "fonte": "ANSA Economia",
+      "titolo": "Lvmh, Damien Bertrand nuovo ceo di Louis Vuitton",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/lvmh-damien-bertrand-nuovo-ceo-di-louis-vuitton_b3002c9b-14e1-4d0d-b9f6-68e414f48b76.html"
+    },
+    {
+      "fonte": "ANSA Economia",
+      "titolo": "Borsa: Europa sui minimi, Madrid perde il rimbalzo e Milano frena con auto e lusso",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/borsa-europa-sui-minimi-madrid-perde-il-rimbalzo-e-milano-frena-con_3f7289d9-c375-4a63-81f7-d3058b34acde.html"
     }
   ]
 }
