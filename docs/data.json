@@ -1,70 +1,70 @@
 {
-  "aggiornato_il": "2026-12-02T04:06:48.399820Z",
+  "aggiornato_il": "2026-12-03T08:47:06.299903Z",
   "sentiment": {
-    "punteggio": 90.3,
+    "punteggio": 91.9,
     "semaforo": "verde",
     "dettaglio": {
       "volatilita": 100,
-      "momentum": 81.25,
+      "momentum": 87.5,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49936.0,
-      "variazione_1g_pct": 1.3,
-      "variazione_1m_pct": 0.88,
-      "variazione_1a_pct": 15.43,
-      "sopra_media_50gg": false,
+      "prezzo": 50398.08,
+      "variazione_1g_pct": -0.06,
+      "variazione_1m_pct": 0.91,
+      "variazione_1a_pct": 16.18,
+      "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7404.2,
-      "variazione_1g_pct": 0.81,
-      "variazione_1m_pct": -2.32,
-      "variazione_1a_pct": 8.68,
+      "prezzo": 7401.26,
+      "variazione_1g_pct": -0.04,
+      "variazione_1m_pct": -1.86,
+      "variazione_1a_pct": 8.37,
       "sopra_media_50gg": false,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 648.76,
-      "variazione_1g_pct": 0.75,
-      "variazione_1m_pct": 0.31,
-      "variazione_1a_pct": 12.77,
+      "prezzo": 657.93,
+      "variazione_1g_pct": 0.29,
+      "variazione_1m_pct": 1.9,
+      "variazione_1a_pct": 14.18,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 200.02,
-      "variazione_1g_pct": 0.89,
-      "variazione_1m_pct": -2.26,
-      "variazione_1a_pct": 9.82,
+      "prezzo": 200.55,
+      "variazione_1g_pct": 0.26,
+      "variazione_1m_pct": -1.76,
+      "variazione_1a_pct": 9.85,
       "sopra_media_50gg": false,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 19.26,
-      "variazione_1g_pct": -12.3,
-      "variazione_1m_pct": -0.82,
-      "variazione_1a_pct": 11.72,
+      "prezzo": 18.77,
+      "variazione_1g_pct": 2.12,
+      "variazione_1m_pct": -9.89,
+      "variazione_1a_pct": 16.73,
       "sopra_media_50gg": false,
-      "sopra_media_200gg": true,
-      "trend": "trend positivo"
+      "sopra_media_200gg": false,
+      "trend": "trend positivo forte"
     }
   },
   "macro": [
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-11-30",
-      "valore": 0.19,
-      "valore_anno_fa": 0.55,
-      "variazione": -0.36
+      "data": "2026-12-02",
+      "valore": 0.21,
+      "valore_anno_fa": 0.58,
+      "variazione": -0.37
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -110,53 +110,53 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "OpenAI fatica a chiudere un round da 20 miliardi",
-      "link": "https://www.ilsole24ore.com/art/openai-fatica-chiudere-round-20-miliardi-AJfNTYYC"
+      "titolo": "L’Antitrust autorizza Intesa all’acquisizione di Mps: ecco tutti i paletti",
+      "link": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse, Milano (+1,3%) riaggancia quota 50.000 punti. Wall Street chiude positiva",
-      "link": "https://www.ilsole24ore.com/art/borse-asia-contrastata-i-guadagni-titoli-tech-wall-street-il-petrolio-AJ5TS3XC"
+      "titolo": "Borse europee poco mosse. A Milano tech in prima fila",
+      "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-l-andamento-indici-giovedi-3-dicembre-2026-AJqSsUaC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Leonardo Maria Del Vecchio capitalizza sull’Ai mentre si allungano le controversie ereditarie su Delfin",
-      "link": "https://www.ilsole24ore.com/art/leonardo-maria-vecchio-capitalizza-sull-ai-mentre-si-allungano-controversie-ereditarie-delfin-AJ7r5aYC"
+      "titolo": "Stellantis debole a Piazza Affari dopo i dati sulle immatricolazioni",
+      "link": "https://www.ilsole24ore.com/art/stellantis-debole-piazza-affari-i-dati-immatricolazioni-AJfxlWZC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Banca d’Italia sanziona esponenti e ex esponenti di Banca Cambiano 1884",
-      "link": "https://www.ilsole24ore.com/art/banca-d-italia-sanziona-esponenti-e-ex-esponenti-banca-cambiano-1884-AJOYqvYC"
+      "titolo": "Airbus, avanti le alleanze con Leonardo",
+      "link": "https://www.ilsole24ore.com/art/airbus-avanti-alleanze-leonardo-AJ3gObaC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse: il valzer di Nvidia fa ballare l’Europa. Wall Street in rialzo. A novembre Milano -0,4%",
-      "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-lunedi-30-novembre-2026-AJ9GhqWC"
+      "titolo": "Ambienta chiude la raccolta del quinto fondo a oltre 2,5 miliardi",
+      "link": "https://www.ilsole24ore.com/art/ambienta-chiude-raccolta-quinto-fondo-oltre-25-miliardi-AJp6lMZC"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il petrolio chiude in forte rialzo a New York a 86,41 dollari",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/01/il-petrolio-chiude-in-forte-rialzo-a-new-york-a-8641-dollari_e5923ee3-62ee-4203-b0b2-0909f3aeb6e8.html"
+      "titolo": "Wef, +89 milioni di posti di lavoro entro il 2032, ma l'Ia creerà squilibri",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/wef-89-milioni-di-posti-di-lavoro-entro-il-2032-ma-lia-creera-squilibri_11e7d675-ad02-4e5c-afaa-ac734e935ebc.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": ">ANSA-BOX/ EssilorLux sale al 100% di Mazzucchelli 1849",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/01/ansa-box-essilorlux-sale-al-100-di-mazzucchelli-1849_1977fb2a-98ec-4c6a-846d-975c7fa70b67.html"
+      "titolo": "Mimit, prezzi carburanti in calo, benzina self a 1,904 euro",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/mimit-prezzi-carburanti-in-calo-benzina-self-a-1904-euro_e3622b48-1145-43d9-af0a-561b8c9be8c8.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "EssilorLux sigla accordo per acquisire restante 65,12% di Mazzucchelli 1849",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/01/essilorlux-sigla-accordo-per-acquisire-restante-6512-di-mazzucchelli-1849_50ead7c3-6924-43e1-8c95-68c24d1a0186.html"
+      "titolo": "Essilux firma il nuovo integrativo, settimana corta in tutti gli stabilimenti italiani",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/essilux-firma-il-nuovo-integrativo-settimana-corta-in-tutti-gli-stabilimenti-italiani_ade10b3e-cdaa-414e-b41f-db1fc5efa8e4.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il prezzo del gas in calo a 83,10 euro al megawattora",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/01/il-prezzo-del-gas-in-calo-a-8310-euro-al-megawattora_1bb4860d-0f80-4002-941e-7dd9d14f7d4b.html"
+      "titolo": "Borsa: l'Europa apre cauta, Francoforte sale dello 0,31%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-leuropa-apre-cauta-francoforte-sale-dello-031_e65ea329-2f69-4b97-a4fc-d7843cdc1d56.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Byd conquista il quinto posto nel mercato auto italiano, quota vicina al 5%",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/01/byd-conquista-il-quinto-posto-nel-mercato-auto-italiano-quota-vicina_53ddf876-6316-48a9-a6ad-5d55fd4a3c52.html"
+      "titolo": "Borsa: l'Europa apre cauta, Francoforte sale dello 0,31%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-leuropa-apre-cauta-francoforte-sale-dello-031_c9273cd3-3630-4218-93dc-f060958d4bd9.html"
     }
   ]
 }
