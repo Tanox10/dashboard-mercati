@@ -1,59 +1,59 @@
 {
-  "aggiornato_il": "2026-12-03T08:47:06.299903Z",
+  "aggiornato_il": "2026-12-04T15:43:56.717709Z",
   "sentiment": {
-    "punteggio": 91.9,
+    "punteggio": 75.6,
     "semaforo": "verde",
     "dettaglio": {
-      "volatilita": 100,
-      "momentum": 87.5,
+      "volatilita": 60,
+      "momentum": 62.5,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 50398.08,
-      "variazione_1g_pct": -0.06,
-      "variazione_1m_pct": 0.91,
-      "variazione_1a_pct": 16.18,
-      "sopra_media_50gg": true,
-      "sopra_media_200gg": true,
-      "trend": "trend positivo forte"
+      "prezzo": 49897.48,
+      "variazione_1g_pct": -0.39,
+      "variazione_1m_pct": -2.22,
+      "variazione_1a_pct": 14.66,
+      "sopra_media_50gg": false,
+      "sopra_media_200gg": false,
+      "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7401.26,
-      "variazione_1g_pct": -0.04,
-      "variazione_1m_pct": -1.86,
-      "variazione_1a_pct": 8.37,
+      "prezzo": 7329.47,
+      "variazione_1g_pct": -1.03,
+      "variazione_1m_pct": -4.67,
+      "variazione_1a_pct": 6.89,
       "sopra_media_50gg": false,
-      "sopra_media_200gg": true,
+      "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 657.93,
-      "variazione_1g_pct": 0.29,
-      "variazione_1m_pct": 1.9,
-      "variazione_1a_pct": 14.18,
+      "prezzo": 657.73,
+      "variazione_1g_pct": 0.16,
+      "variazione_1m_pct": 0.05,
+      "variazione_1a_pct": 13.63,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 200.55,
-      "variazione_1g_pct": 0.26,
-      "variazione_1m_pct": -1.76,
-      "variazione_1a_pct": 9.85,
+      "prezzo": 199.21,
+      "variazione_1g_pct": -0.75,
+      "variazione_1m_pct": -4.16,
+      "variazione_1a_pct": 8.55,
       "sopra_media_50gg": false,
-      "sopra_media_200gg": true,
+      "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 18.77,
-      "variazione_1g_pct": 2.12,
-      "variazione_1m_pct": -9.89,
-      "variazione_1a_pct": 16.73,
-      "sopra_media_50gg": false,
-      "sopra_media_200gg": false,
+      "prezzo": 21.27,
+      "variazione_1g_pct": 15.22,
+      "variazione_1m_pct": 28.06,
+      "variazione_1a_pct": 34.79,
+      "sopra_media_50gg": true,
+      "sopra_media_200gg": true,
       "trend": "trend positivo forte"
     }
   },
@@ -61,10 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-02",
-      "valore": 0.21,
-      "valore_anno_fa": 0.58,
-      "variazione": -0.37
+      "data": "2026-12-03",
+      "valore": 0.22,
+      "valore_anno_fa": 0.57,
+      "variazione": -0.35
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -77,10 +77,10 @@
     {
       "nome": "Disoccupazione USA",
       "unita": "%",
-      "data": "2026-10-01",
-      "valore": 4.1,
-      "valore_anno_fa": 4.4,
-      "variazione": -0.3
+      "data": "2026-11-01",
+      "valore": 4.0,
+      "valore_anno_fa": 4.5,
+      "variazione": -0.5
     },
     {
       "nome": "Debito/PIL USA",
@@ -110,13 +110,18 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "L’Antitrust autorizza Intesa all’acquisizione di Mps: ecco tutti i paletti",
-      "link": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC"
+      "titolo": "UniCredit, offensiva su Commerz: in assemblea la sfiducia al board tedesco",
+      "link": "https://www.ilsole24ore.com/art/unicredit-offensiva-commerz-assemblea-sfiducia-board-tedesco-AJ4kI7aC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse europee poco mosse. A Milano tech in prima fila",
-      "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-l-andamento-indici-giovedi-3-dicembre-2026-AJqSsUaC"
+      "titolo": "Borse, il tech soffre su timori OpenAI. Bitcoin ancora in caduta",
+      "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "L’Antitrust autorizza Intesa all’acquisizione di Mps: ecco tutti i paletti",
+      "link": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -129,34 +134,29 @@
       "link": "https://www.ilsole24ore.com/art/airbus-avanti-alleanze-leonardo-AJ3gObaC"
     },
     {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "Ambienta chiude la raccolta del quinto fondo a oltre 2,5 miliardi",
-      "link": "https://www.ilsole24ore.com/art/ambienta-chiude-raccolta-quinto-fondo-oltre-25-miliardi-AJp6lMZC"
+      "fonte": "ANSA Economia",
+      "titolo": "Saipem acquisisce tecnologie per il Saf da Global Bioenergies",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/saipem-acquisisce-tecnologie-per-il-saf-da-global-bioenergies_7b9701af-5948-4a09-90e1-cb213579946b.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Wef, +89 milioni di posti di lavoro entro il 2032, ma l'Ia creerà squilibri",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/wef-89-milioni-di-posti-di-lavoro-entro-il-2032-ma-lia-creera-squilibri_11e7d675-ad02-4e5c-afaa-ac734e935ebc.html"
+      "titolo": "Manovra: maggioranza ancora al lavoro sul condono, emendamento in arrivo a metà settimana",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Mimit, prezzi carburanti in calo, benzina self a 1,904 euro",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/mimit-prezzi-carburanti-in-calo-benzina-self-a-1904-euro_e3622b48-1145-43d9-af0a-561b8c9be8c8.html"
+      "titolo": "Sindacati, sciopero per i 7.850 dipendenti di Decathlon per contratto integrativo",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/sindacati-sciopero-per-i-7.850-dipendenti-di-decathlon-per-contratto-integrativo_91be8315-0f78-4df9-bfee-da62b3927ac9.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Essilux firma il nuovo integrativo, settimana corta in tutti gli stabilimenti italiani",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/essilux-firma-il-nuovo-integrativo-settimana-corta-in-tutti-gli-stabilimenti-italiani_ade10b3e-cdaa-414e-b41f-db1fc5efa8e4.html"
+      "titolo": "Borsa: Europa in ordine sparso dopo Wall Street, Milano -0,2%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-europa-in-ordine-sparso-dopo-wall-street-milano-02_437bd0e4-dca3-42c7-b0cc-361a5fbe6be8.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Borsa: l'Europa apre cauta, Francoforte sale dello 0,31%",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-leuropa-apre-cauta-francoforte-sale-dello-031_e65ea329-2f69-4b97-a4fc-d7843cdc1d56.html"
-    },
-    {
-      "fonte": "ANSA Economia",
-      "titolo": "Borsa: l'Europa apre cauta, Francoforte sale dello 0,31%",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-leuropa-apre-cauta-francoforte-sale-dello-031_c9273cd3-3630-4218-93dc-f060958d4bd9.html"
+      "titolo": "Danfoss chiude su Alfagomma, dal 1 gennaio integrata in 'Fluid Conveyance'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/danfoss-chiude-su-alfagomma-dal-1-gennaio-integrata-in-fluid-conveyance_424b9a52-d5c4-40c1-b22e-e06ed81e8f71.html"
     }
   ]
 }
