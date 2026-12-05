@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-04T15:43:56.717709Z",
+  "aggiornato_il": "2026-12-05T16:10:04.095963Z",
   "sentiment": {
     "punteggio": 75.6,
     "semaforo": "verde",
@@ -12,46 +12,46 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49897.48,
-      "variazione_1g_pct": -0.39,
-      "variazione_1m_pct": -2.22,
-      "variazione_1a_pct": 14.66,
+      "prezzo": 49893.0,
+      "variazione_1g_pct": -0.4,
+      "variazione_1m_pct": -2.23,
+      "variazione_1a_pct": 14.65,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7329.47,
-      "variazione_1g_pct": -1.03,
-      "variazione_1m_pct": -4.67,
-      "variazione_1a_pct": 6.89,
+      "prezzo": 7297.07,
+      "variazione_1g_pct": -1.47,
+      "variazione_1m_pct": -5.09,
+      "variazione_1a_pct": 6.42,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 657.73,
-      "variazione_1g_pct": 0.16,
-      "variazione_1m_pct": 0.05,
-      "variazione_1a_pct": 13.63,
+      "prezzo": 656.6,
+      "variazione_1g_pct": -0.01,
+      "variazione_1m_pct": -0.12,
+      "variazione_1a_pct": 13.43,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 199.21,
-      "variazione_1g_pct": -0.75,
-      "variazione_1m_pct": -4.16,
-      "variazione_1a_pct": 8.55,
+      "prezzo": 198.25,
+      "variazione_1g_pct": -1.23,
+      "variazione_1m_pct": -4.63,
+      "variazione_1a_pct": 8.02,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 21.27,
-      "variazione_1g_pct": 15.22,
-      "variazione_1m_pct": 28.06,
-      "variazione_1a_pct": 34.79,
+      "prezzo": 21.67,
+      "variazione_1g_pct": 17.39,
+      "variazione_1m_pct": 30.46,
+      "variazione_1a_pct": 37.33,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -61,10 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-03",
+      "data": "2026-12-04",
       "valore": 0.22,
-      "valore_anno_fa": 0.57,
-      "variazione": -0.35
+      "valore_anno_fa": 0.59,
+      "variazione": -0.37
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -110,13 +110,18 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "UniCredit, offensiva su Commerz: in assemblea la sfiducia al board tedesco",
-      "link": "https://www.ilsole24ore.com/art/unicredit-offensiva-commerz-assemblea-sfiducia-board-tedesco-AJ4kI7aC"
+      "titolo": "Nvidia, il ceo Huang di nuovo sotto torchio per la sexy story e lo spionaggio",
+      "link": "https://www.ilsole24ore.com/art/nvidia-ceo-huang-nuovo-sotto-torchio-la-sexy-story-e-spionaggio-AJyUz8cC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse, il tech soffre su timori OpenAI. Bitcoin ancora in caduta",
+      "titolo": "Borse, nuova tempesta sull’AI: il Nasdaq cede il 2,37%, bitcoin sotto 50.000 dollari",
       "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "UniCredit, offensiva su Commerz: in assemblea la sfiducia al board tedesco",
+      "link": "https://www.ilsole24ore.com/art/unicredit-offensiva-commerz-assemblea-sfiducia-board-tedesco-AJ4kI7aC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -129,34 +134,29 @@
       "link": "https://www.ilsole24ore.com/art/stellantis-debole-piazza-affari-i-dati-immatricolazioni-AJfxlWZC"
     },
     {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "Airbus, avanti le alleanze con Leonardo",
-      "link": "https://www.ilsole24ore.com/art/airbus-avanti-alleanze-leonardo-AJ3gObaC"
+      "fonte": "ANSA Economia",
+      "titolo": "ASviS, 'in manovra servono risorse per adattamento ai cambiamenti climatici'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/asvis-in-manovra-servono-risorse-per-adattamento-ai-cambiamenti-climatici_fd468af8-ccc8-484a-a4dd-e0f165c3439c.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Saipem acquisisce tecnologie per il Saf da Global Bioenergies",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/saipem-acquisisce-tecnologie-per-il-saf-da-global-bioenergies_7b9701af-5948-4a09-90e1-cb213579946b.html"
+      "titolo": "Immacolata: albero per 9 famiglie su 10: in 3,6 milioni scelgono quello vero",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/immacolata-albero-per-9-famiglie-su-10-in-36-milioni-scelgono-quello-vero_38f9a2f8-49eb-426e-9164-ede4f3802557.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Manovra: maggioranza ancora al lavoro sul condono, emendamento in arrivo a metà settimana",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html"
+      "titolo": "Bitcoin ancora in calo, scende sotto i 42.000 dollari",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_4a95ba2d-a1d4-4701-9e8f-6cfb3a8d5b73.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Sindacati, sciopero per i 7.850 dipendenti di Decathlon per contratto integrativo",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/sindacati-sciopero-per-i-7.850-dipendenti-di-decathlon-per-contratto-integrativo_91be8315-0f78-4df9-bfee-da62b3927ac9.html"
+      "titolo": "Sono stati inaugurati i nuovi tornanti del colle di Tenda",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/sono-stati-inaugurati-i-nuovi-tornanti-del-colle-di-tenda_264de913-598b-417a-ae51-7059b6173d10.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Borsa: Europa in ordine sparso dopo Wall Street, Milano -0,2%",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-europa-in-ordine-sparso-dopo-wall-street-milano-02_437bd0e4-dca3-42c7-b0cc-361a5fbe6be8.html"
-    },
-    {
-      "fonte": "ANSA Economia",
-      "titolo": "Danfoss chiude su Alfagomma, dal 1 gennaio integrata in 'Fluid Conveyance'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/04/danfoss-chiude-su-alfagomma-dal-1-gennaio-integrata-in-fluid-conveyance_424b9a52-d5c4-40c1-b22e-e06ed81e8f71.html"
+      "titolo": "Su euro digitale si cerca intesa Ue il 9, 'accesso universale' ma nodo sanzioni",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/su-euro-digitale-si-cerca-intesa-ue-il-9-accesso-universale-ma-nodo-sanzioni_8b086e67-d5f8-41ea-a093-0f77a7ce358f.html"
     }
   ]
 }
