@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-05T16:10:04.095963Z",
+  "aggiornato_il": "2026-12-06T16:12:40.475094Z",
   "sentiment": {
     "punteggio": 75.6,
     "semaforo": "verde",
@@ -110,13 +110,18 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Nvidia, il ceo Huang di nuovo sotto torchio per la sexy story e lo spionaggio",
-      "link": "https://www.ilsole24ore.com/art/nvidia-ceo-huang-nuovo-sotto-torchio-la-sexy-story-e-spionaggio-AJyUz8cC"
+      "titolo": "Crypto in caduta libera, vulnerabilità scoperte da OpenAI e Anthropic",
+      "link": "https://www.ilsole24ore.com/art/crypto-caduta-libera-vulnerabilita-scoperte-openai-e-anthropic-AJmukOdC"
     },
     {
       "fonte": "Il Sole 24 Ore",
       "titolo": "Borse, nuova tempesta sull’AI: il Nasdaq cede il 2,37%, bitcoin sotto 50.000 dollari",
       "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "Nvidia, il ceo Huang di nuovo sotto torchio per la sexy story e lo spionaggio",
+      "link": "https://www.ilsole24ore.com/art/nvidia-ceo-huang-nuovo-sotto-torchio-la-sexy-story-e-spionaggio-AJyUz8cC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -129,34 +134,29 @@
       "link": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC"
     },
     {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "Stellantis debole a Piazza Affari dopo i dati sulle immatricolazioni",
-      "link": "https://www.ilsole24ore.com/art/stellantis-debole-piazza-affari-i-dati-immatricolazioni-AJfxlWZC"
+      "fonte": "ANSA Economia",
+      "titolo": "Bozza condono, silenzio-assenso anche con vincoli paesaggistici",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_3d55ecb0-346f-45cc-9726-3e1288e6ace4.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "ASviS, 'in manovra servono risorse per adattamento ai cambiamenti climatici'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/asvis-in-manovra-servono-risorse-per-adattamento-ai-cambiamenti-climatici_fd468af8-ccc8-484a-a4dd-e0f165c3439c.html"
+      "titolo": "Eventi climatici estremi spingeranno prezzi alimentari nei prossimi mesi in Ue",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/eventi-climatici-estremi-spingeranno-prezzi-alimentari-nei-prossimi-mesi-in-ue_dd71cabe-f2f6-41c5-813f-a2b87fbbf840.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Immacolata: albero per 9 famiglie su 10: in 3,6 milioni scelgono quello vero",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/immacolata-albero-per-9-famiglie-su-10-in-36-milioni-scelgono-quello-vero_38f9a2f8-49eb-426e-9164-ede4f3802557.html"
+      "titolo": "Rivoluzione a Wall Street, da oggi i listini aperti tutta la notte",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/rivoluzione-a-wall-street-da-oggi-i-listini-aperti-tutta-la-notte_4094a76e-8e61-4151-a379-dabda113f289.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Bitcoin ancora in calo, scende sotto i 42.000 dollari",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_4a95ba2d-a1d4-4701-9e8f-6cfb3a8d5b73.html"
+      "titolo": "Faro sui extra-costi per i voli, con servizi aggiuntivi prezzo biglietto fino a +406%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/faro-sui-extra-costi-per-i-voli-con-servizi-aggiuntivi-prezzo_76bf15fa-a236-421f-a680-df5a8ee0b14b.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Sono stati inaugurati i nuovi tornanti del colle di Tenda",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/sono-stati-inaugurati-i-nuovi-tornanti-del-colle-di-tenda_264de913-598b-417a-ae51-7059b6173d10.html"
-    },
-    {
-      "fonte": "ANSA Economia",
-      "titolo": "Su euro digitale si cerca intesa Ue il 9, 'accesso universale' ma nodo sanzioni",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/su-euro-digitale-si-cerca-intesa-ue-il-9-accesso-universale-ma-nodo-sanzioni_8b086e67-d5f8-41ea-a093-0f77a7ce358f.html"
+      "titolo": "Assoutenti, prezzi aerei fuori controllo, fino a 560 euro per volare a Catania",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/assoutenti-prezzi-aerei-fuori-controllo-fino-a-560-euro-per-volare_1c3c8d9d-703d-4e12-8a03-6ace1e3dced5.html"
     }
   ]
 }
