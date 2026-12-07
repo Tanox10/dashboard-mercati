@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-06T16:12:40.475094Z",
+  "aggiornato_il": "2026-12-07T20:35:56.603472Z",
   "sentiment": {
     "punteggio": 75.6,
     "semaforo": "verde",
@@ -12,46 +12,46 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49893.0,
-      "variazione_1g_pct": -0.4,
-      "variazione_1m_pct": -2.23,
-      "variazione_1a_pct": 14.65,
+      "prezzo": 49763.33,
+      "variazione_1g_pct": -0.26,
+      "variazione_1m_pct": -0.58,
+      "variazione_1a_pct": 14.57,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7297.07,
-      "variazione_1g_pct": -1.47,
-      "variazione_1m_pct": -5.09,
-      "variazione_1a_pct": 6.42,
+      "prezzo": 7208.72,
+      "variazione_1g_pct": -1.21,
+      "variazione_1m_pct": -2.28,
+      "variazione_1a_pct": 4.92,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 656.6,
-      "variazione_1g_pct": -0.01,
-      "variazione_1m_pct": -0.12,
-      "variazione_1a_pct": 13.43,
+      "prezzo": 654.99,
+      "variazione_1g_pct": -0.25,
+      "variazione_1m_pct": 1.03,
+      "variazione_1a_pct": 13.17,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 198.25,
-      "variazione_1g_pct": -1.23,
-      "variazione_1m_pct": -4.63,
-      "variazione_1a_pct": 8.02,
+      "prezzo": 196.54,
+      "variazione_1g_pct": -0.86,
+      "variazione_1m_pct": -1.57,
+      "variazione_1a_pct": 6.9,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 21.67,
-      "variazione_1g_pct": 17.39,
-      "variazione_1m_pct": 30.46,
-      "variazione_1a_pct": 37.33,
+      "prezzo": 23.53,
+      "variazione_1g_pct": 8.58,
+      "variazione_1m_pct": -8.23,
+      "variazione_1a_pct": 52.69,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -110,13 +110,23 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Crypto in caduta libera, vulnerabilità scoperte da OpenAI e Anthropic",
-      "link": "https://www.ilsole24ore.com/art/crypto-caduta-libera-vulnerabilita-scoperte-openai-e-anthropic-AJmukOdC"
+      "titolo": "Mercedes e sindacati trovano l’accordo: 7 miliardi di investimenti e aumento orario senza aumento salariale",
+      "link": "https://www.ilsole24ore.com/art/mercedes-trova-l-intesa-i-lavoratori-ora-tocca-volkswagen-AJKYkJeC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse, nuova tempesta sull’AI: il Nasdaq cede il 2,37%, bitcoin sotto 50.000 dollari",
-      "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC"
+      "titolo": "Borse, i tech agitano ancora listini mondiali. A Wall Street in rosso Nvidia",
+      "link": "https://www.ilsole24ore.com/art/borsa-taiwan-perde-47percento-le-vendite-massicce-semiconduttori-AJVPSAeC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "Vincent Bollorè schiaffeggiato in tribunale a Parigi",
+      "link": "https://www.ilsole24ore.com/art/vincent-bollore-schiaffeggiato-tribunale-parigi-AJ8sFneC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "LG, attacco hacker alla divisione che produce le batterie per Tesla e GM",
+      "link": "https://www.ilsole24ore.com/art/lg-attacco-hacker-divisione-che-produce-batterie-tesla-e-gm-AJx6NGeC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -124,39 +134,29 @@
       "link": "https://www.ilsole24ore.com/art/nvidia-ceo-huang-nuovo-sotto-torchio-la-sexy-story-e-spionaggio-AJyUz8cC"
     },
     {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "UniCredit, offensiva su Commerz: in assemblea la sfiducia al board tedesco",
-      "link": "https://www.ilsole24ore.com/art/unicredit-offensiva-commerz-assemblea-sfiducia-board-tedesco-AJ4kI7aC"
-    },
-    {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "L’Antitrust autorizza Intesa all’acquisizione di Mps: ecco tutti i paletti",
-      "link": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC"
+      "fonte": "ANSA Economia",
+      "titolo": "Primo ok dall'Eurocamera al compromesso sulla revisione dell'Ets",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/primo-ok-dalleurocamera-al-compromesso-sulla-revisione-dellets_fa172304-dd54-4b40-b867-78cb1f012409.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Bozza condono, silenzio-assenso anche con vincoli paesaggistici",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_3d55ecb0-346f-45cc-9726-3e1288e6ace4.html"
+      "titolo": "La Fed verso l'aumento dei tassi, Trump alla finestra",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_1967b504-ef40-44b8-9346-4a4f0057f65e.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Eventi climatici estremi spingeranno prezzi alimentari nei prossimi mesi in Ue",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/eventi-climatici-estremi-spingeranno-prezzi-alimentari-nei-prossimi-mesi-in-ue_dd71cabe-f2f6-41c5-813f-a2b87fbbf840.html"
+      "titolo": "Giorgetti, aumento tassi non è indolore, pagheremo già quest'anno 14 miliardi in più",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Rivoluzione a Wall Street, da oggi i listini aperti tutta la notte",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/rivoluzione-a-wall-street-da-oggi-i-listini-aperti-tutta-la-notte_4094a76e-8e61-4151-a379-dabda113f289.html"
+      "titolo": "Iceye (Iris) deposita in Consob il documento Opa su Avio",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/iceye-iris-deposita-in-consob-il-documento-opa-su-avio_fbd06253-e550-4e37-ae69-350844f16ba5.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Faro sui extra-costi per i voli, con servizi aggiuntivi prezzo biglietto fino a +406%",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/faro-sui-extra-costi-per-i-voli-con-servizi-aggiuntivi-prezzo_76bf15fa-a236-421f-a680-df5a8ee0b14b.html"
-    },
-    {
-      "fonte": "ANSA Economia",
-      "titolo": "Assoutenti, prezzi aerei fuori controllo, fino a 560 euro per volare a Catania",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/assoutenti-prezzi-aerei-fuori-controllo-fino-a-560-euro-per-volare_1c3c8d9d-703d-4e12-8a03-6ace1e3dced5.html"
+      "titolo": "I future sul gas a 75,4 euro, i minimi da ottobre",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/i-future-sul-gas-a-754-euro-i-minimi-da-ottobre_bc7028d4-f08d-423d-b490-eb3b7756e67e.html"
     }
   ]
 }
