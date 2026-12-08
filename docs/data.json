@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-07T20:35:56.603472Z",
+  "aggiornato_il": "2026-12-08T19:23:03.888704Z",
   "sentiment": {
     "punteggio": 75.6,
     "semaforo": "verde",
@@ -12,46 +12,46 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49763.33,
-      "variazione_1g_pct": -0.26,
-      "variazione_1m_pct": -0.58,
-      "variazione_1a_pct": 14.57,
+      "prezzo": 49765.3,
+      "variazione_1g_pct": 0.0,
+      "variazione_1m_pct": -0.57,
+      "variazione_1a_pct": 14.58,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7208.72,
-      "variazione_1g_pct": -1.21,
-      "variazione_1m_pct": -2.28,
-      "variazione_1a_pct": 4.92,
+      "prezzo": 7260.62,
+      "variazione_1g_pct": 0.53,
+      "variazione_1m_pct": -1.58,
+      "variazione_1a_pct": 6.05,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 654.99,
-      "variazione_1g_pct": -0.25,
-      "variazione_1m_pct": 1.03,
-      "variazione_1a_pct": 13.17,
+      "prezzo": 653.23,
+      "variazione_1g_pct": -0.27,
+      "variazione_1m_pct": 0.76,
+      "variazione_1a_pct": 12.95,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 196.54,
-      "variazione_1g_pct": -0.86,
-      "variazione_1m_pct": -1.57,
-      "variazione_1a_pct": 6.9,
+      "prezzo": 197.6,
+      "variazione_1g_pct": 0.43,
+      "variazione_1m_pct": -1.04,
+      "variazione_1a_pct": 7.86,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 23.53,
-      "variazione_1g_pct": 8.58,
-      "variazione_1m_pct": -8.23,
-      "variazione_1a_pct": 52.69,
+      "prezzo": 21.69,
+      "variazione_1g_pct": -6.75,
+      "variazione_1m_pct": -15.41,
+      "variazione_1a_pct": 30.19,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -61,10 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-04",
+      "data": "2026-12-07",
       "valore": 0.22,
-      "valore_anno_fa": 0.59,
-      "variazione": -0.37
+      "valore_anno_fa": 0.6,
+      "variazione": -0.38
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -115,8 +115,8 @@
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse, i tech agitano ancora listini mondiali. A Wall Street in rosso Nvidia",
-      "link": "https://www.ilsole24ore.com/art/borsa-taiwan-perde-47percento-le-vendite-massicce-semiconduttori-AJVPSAeC"
+      "titolo": "I dubbi sull'AI e l'attesa Fed zavorrano le Borse Ue, Milano chiude sulla parità col tonfo di Stellantis",
+      "link": "https://www.ilsole24ore.com/art/borsa-prove-rimbalzo-l-europa-occhi-puntati-ancora-tech-AJIGWKfC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -135,28 +135,28 @@
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Primo ok dall'Eurocamera al compromesso sulla revisione dell'Ets",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/primo-ok-dalleurocamera-al-compromesso-sulla-revisione-dellets_fa172304-dd54-4b40-b867-78cb1f012409.html"
+      "titolo": "Il gas prosegue in forte rialzo sul mercato di Amsterdam (+6,3%)",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/il-gas-prosegue-in-forte-rialzo-sul-mercato-di-amsterdam-63_5a64cf24-c4e5-4091-9f81-c7f05a975ddd.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "La Fed verso l'aumento dei tassi, Trump alla finestra",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_1967b504-ef40-44b8-9346-4a4f0057f65e.html"
+      "titolo": "Intesa rilancia ancora per Mps, 30 centesimi in più se l'opas arriva al 90%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/intesa-rilancia-ancora-per-mps-30-centesimi-in-piu-se-lopas-arriva-al-90_199ccc25-c692-4271-be58-71bd4d153378.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Giorgetti, aumento tassi non è indolore, pagheremo già quest'anno 14 miliardi in più",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html"
+      "titolo": "Macrì (Leonardo), prossimo cda il 10 dicembre",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/macri-leonardo-prossimo-cda-il-10-dicembre_3a08015f-6341-44b4-9428-7983c116c5ff.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Iceye (Iris) deposita in Consob il documento Opa su Avio",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/iceye-iris-deposita-in-consob-il-documento-opa-su-avio_fbd06253-e550-4e37-ae69-350844f16ba5.html"
+      "titolo": "Lo spread Btp-Bund chiude in calo a 98 punti base",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/lo-spread-btp-bund-chiude-in-calo-a-98-punti-base_67fffc8e-8a15-42af-bb8b-9c47ab124876.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "I future sul gas a 75,4 euro, i minimi da ottobre",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/i-future-sul-gas-a-754-euro-i-minimi-da-ottobre_bc7028d4-f08d-423d-b490-eb3b7756e67e.html"
+      "titolo": "Borsa: Milano invariata, corre Amplifon, Stellantis a picco",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/borsa-milano-invariata-corre-amplifon-stellantis-a-picco_b807d42e-6b56-42c1-8c74-eaf49d15db22.html"
     }
   ]
 }
