@@ -1,57 +1,57 @@
 {
-  "aggiornato_il": "2026-12-08T19:23:03.888704Z",
+  "aggiornato_il": "2026-12-09T22:10:56.277617Z",
   "sentiment": {
-    "punteggio": 75.6,
+    "punteggio": 78.8,
     "semaforo": "verde",
     "dettaglio": {
       "volatilita": 60,
-      "momentum": 62.5,
+      "momentum": 75.0,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49765.3,
-      "variazione_1g_pct": 0.0,
-      "variazione_1m_pct": -0.57,
-      "variazione_1a_pct": 14.58,
-      "sopra_media_50gg": false,
-      "sopra_media_200gg": false,
-      "trend": "trend positivo"
+      "prezzo": 50452.52,
+      "variazione_1g_pct": 1.38,
+      "variazione_1m_pct": -1.84,
+      "variazione_1a_pct": 15.78,
+      "sopra_media_50gg": true,
+      "sopra_media_200gg": true,
+      "trend": "trend positivo forte"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7260.62,
-      "variazione_1g_pct": 0.53,
-      "variazione_1m_pct": -1.58,
-      "variazione_1a_pct": 6.05,
+      "prezzo": 7258.07,
+      "variazione_1g_pct": 0.01,
+      "variazione_1m_pct": -3.87,
+      "variazione_1a_pct": 6.1,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 653.23,
-      "variazione_1g_pct": -0.27,
-      "variazione_1m_pct": 0.76,
-      "variazione_1a_pct": 12.95,
+      "prezzo": 656.02,
+      "variazione_1g_pct": 0.43,
+      "variazione_1m_pct": -0.08,
+      "variazione_1a_pct": 13.54,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 197.6,
-      "variazione_1g_pct": 0.43,
-      "variazione_1m_pct": -1.04,
-      "variazione_1a_pct": 7.86,
+      "prezzo": 197.67,
+      "variazione_1g_pct": 0.05,
+      "variazione_1m_pct": -3.49,
+      "variazione_1a_pct": 7.92,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 21.69,
-      "variazione_1g_pct": -6.75,
-      "variazione_1m_pct": -15.41,
-      "variazione_1a_pct": 30.19,
+      "prezzo": 20.73,
+      "variazione_1g_pct": -5.04,
+      "variazione_1m_pct": 4.07,
+      "variazione_1a_pct": 22.45,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -61,10 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-07",
-      "valore": 0.22,
-      "valore_anno_fa": 0.6,
-      "variazione": -0.38
+      "data": "2026-12-09",
+      "valore": 0.14,
+      "valore_anno_fa": 0.57,
+      "variazione": -0.43
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -110,13 +110,18 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
+      "titolo": "Intesa rilancia sull’Opas Mps: 1,55 euro in contanti se le adesioni raggiungono il 90%",
+      "link": "https://www.ilsole24ore.com/art/intesa-rilancia-sull-opas-mps-155-euro-contanti-se-adesioni-raggiungono-90percento-AJNpBmfC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
       "titolo": "Mercedes e sindacati trovano l’accordo: 7 miliardi di investimenti e aumento orario senza aumento salariale",
       "link": "https://www.ilsole24ore.com/art/mercedes-trova-l-intesa-i-lavoratori-ora-tocca-volkswagen-AJKYkJeC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "I dubbi sull'AI e l'attesa Fed zavorrano le Borse Ue, Milano chiude sulla parità col tonfo di Stellantis",
-      "link": "https://www.ilsole24ore.com/art/borsa-prove-rimbalzo-l-europa-occhi-puntati-ancora-tech-AJIGWKfC"
+      "titolo": "Il New York Times fa causa a SpaceXSI per il chatbot Grok",
+      "link": "https://www.ilsole24ore.com/art/il-new-york-times-fa-causa-spacexsi-il-chatbot-grok-AJaH9UfC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -129,34 +134,29 @@
       "link": "https://www.ilsole24ore.com/art/lg-attacco-hacker-divisione-che-produce-batterie-tesla-e-gm-AJx6NGeC"
     },
     {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "Nvidia, il ceo Huang di nuovo sotto torchio per la sexy story e lo spionaggio",
-      "link": "https://www.ilsole24ore.com/art/nvidia-ceo-huang-nuovo-sotto-torchio-la-sexy-story-e-spionaggio-AJyUz8cC"
+      "fonte": "ANSA Economia",
+      "titolo": "Warsh respinge il pressing di Trump, la Fed rialza all'unanimità i tassi. Il tycoon attacca",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-respinge-il-pressing-di-trump-la-fed-rialza-allunanimita-i-tassi.-il-tycoon-attacca_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il gas prosegue in forte rialzo sul mercato di Amsterdam (+6,3%)",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/il-gas-prosegue-in-forte-rialzo-sul-mercato-di-amsterdam-63_5a64cf24-c4e5-4091-9f81-c7f05a975ddd.html"
+      "titolo": "Il petrolio chiude in calo a New York a 82,01 dollari",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/il-petrolio-chiude-in-calo-a-new-york-a-8201-dollari_666ddbc4-5862-47c9-ba7f-c7a3491e1303.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Intesa rilancia ancora per Mps, 30 centesimi in più se l'opas arriva al 90%",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/intesa-rilancia-ancora-per-mps-30-centesimi-in-piu-se-lopas-arriva-al-90_199ccc25-c692-4271-be58-71bd4d153378.html"
+      "titolo": "Warsh, 'l'inflazione rimane elevata, garantiremo la stabilità dei prezzi'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-linflazione-rimane-elevata-garantiremo-la-stabilita-dei-prezzi_5d83fb2e-1de9-492b-8f5a-6520c8cd4ded.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Macrì (Leonardo), prossimo cda il 10 dicembre",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/macri-leonardo-prossimo-cda-il-10-dicembre_3a08015f-6341-44b4-9428-7983c116c5ff.html"
+      "titolo": "La Fed rialza i tassi dello 0,25% malgrado le pressioni di Trump",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump_97977992-370d-4e16-969f-892fd019584e.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Lo spread Btp-Bund chiude in calo a 98 punti base",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/lo-spread-btp-bund-chiude-in-calo-a-98-punti-base_67fffc8e-8a15-42af-bb8b-9c47ab124876.html"
-    },
-    {
-      "fonte": "ANSA Economia",
-      "titolo": "Borsa: Milano invariata, corre Amplifon, Stellantis a picco",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/08/borsa-milano-invariata-corre-amplifon-stellantis-a-picco_b807d42e-6b56-42c1-8c74-eaf49d15db22.html"
+      "titolo": "Natalie Harp, la 'stampante umana' fedelissima di Trump",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/natalie-harp-la-stampante-umana-fedelissima-di-trump_8cf5dd8d-e333-4729-8aef-63e805b3064f.html"
     }
   ]
 }
