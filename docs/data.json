@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-09T22:10:56.277617Z",
+  "aggiornato_il": "2026-12-10T23:49:33.243294Z",
   "sentiment": {
     "punteggio": 78.8,
     "semaforo": "verde",
@@ -12,7 +12,7 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 50452.52,
+      "prezzo": 50453.0,
       "variazione_1g_pct": 1.38,
       "variazione_1m_pct": -1.84,
       "variazione_1a_pct": 15.78,
@@ -21,10 +21,10 @@
       "trend": "trend positivo forte"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7258.07,
-      "variazione_1g_pct": 0.01,
-      "variazione_1m_pct": -3.87,
-      "variazione_1a_pct": 6.1,
+      "prezzo": 7046.57,
+      "variazione_1g_pct": -2.91,
+      "variazione_1m_pct": -6.31,
+      "variazione_1a_pct": 2.32,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
@@ -39,19 +39,19 @@
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 197.67,
-      "variazione_1g_pct": 0.05,
-      "variazione_1m_pct": -3.49,
-      "variazione_1a_pct": 7.92,
+      "prezzo": 191.74,
+      "variazione_1g_pct": -3.0,
+      "variazione_1m_pct": -5.95,
+      "variazione_1a_pct": 3.98,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 20.73,
-      "variazione_1g_pct": -5.04,
-      "variazione_1m_pct": 4.07,
-      "variazione_1a_pct": 22.45,
+      "prezzo": 26.23,
+      "variazione_1g_pct": 26.53,
+      "variazione_1m_pct": 34.79,
+      "variazione_1a_pct": 66.33,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -61,18 +61,18 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-09",
-      "valore": 0.14,
-      "valore_anno_fa": 0.57,
-      "variazione": -0.43
+      "data": "2026-12-10",
+      "valore": 0.15,
+      "valore_anno_fa": 0.59,
+      "variazione": -0.44
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
       "unita": "%",
-      "valore": 4.08,
+      "valore": 3.73,
       "valore_anno_fa": null,
       "variazione": null,
-      "data": "2026-10-01"
+      "data": "2026-11-01"
     },
     {
       "nome": "Disoccupazione USA",
@@ -110,8 +110,8 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Intesa rilancia sull’Opas Mps: 1,55 euro in contanti se le adesioni raggiungono il 90%",
-      "link": "https://www.ilsole24ore.com/art/intesa-rilancia-sull-opas-mps-155-euro-contanti-se-adesioni-raggiungono-90percento-AJNpBmfC"
+      "titolo": "O’Leary (Ryanair): «L’Italia vale 100 milioni di passeggeri. Abbasseremo ancora le tariffe»",
+      "link": "https://www.ilsole24ore.com/art/o-leary-ryanair-l-italia-vale-100-milioni-passeggeri-abbasseremo-ancora-tariffe-AJUIrZhC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -135,28 +135,28 @@
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Warsh respinge il pressing di Trump, la Fed rialza all'unanimità i tassi. Il tycoon attacca",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-respinge-il-pressing-di-trump-la-fed-rialza-allunanimita-i-tassi.-il-tycoon-attacca_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
+      "titolo": "Dietrofront sul Superbonus, più fondi per l'IA",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/dietrofront-sul-superbonus-piu-fondi-per-lia_a9989c02-1412-49f4-9bdc-8c6c03cd25fb.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il petrolio chiude in calo a New York a 82,01 dollari",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/il-petrolio-chiude-in-calo-a-new-york-a-8201-dollari_666ddbc4-5862-47c9-ba7f-c7a3491e1303.html"
+      "titolo": "Leonardo, ok cda ad aumento quota in Avio al 29,9%, 'positivo interesse Iceya'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/leonardo-ok-cda-ad-aumento-quota-in-avio-al-299-positivo-interesse-iceya_d9dd7d2f-2bd2-4f32-89df-aa716b8a3539.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Warsh, 'l'inflazione rimane elevata, garantiremo la stabilità dei prezzi'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-linflazione-rimane-elevata-garantiremo-la-stabilita-dei-prezzi_5d83fb2e-1de9-492b-8f5a-6520c8cd4ded.html"
+      "titolo": "Nuova bozza condono, sanzioni per i dirigenti che non rispettano tempi su pareri",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_422e0249-0bde-4cdb-a3bd-7d1955472cda.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "La Fed rialza i tassi dello 0,25% malgrado le pressioni di Trump",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump_97977992-370d-4e16-969f-892fd019584e.html"
+      "titolo": "Bozza condono, più tutele antisismiche, resta silenzio-assenso su vincoli paesaggio",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/bozza-condono-piu-tutele-antisismiche-resta-silenzio-assenso-su-vincoli-paesaggio_a5b08a36-7567-4b6a-b348-d3f41823d4ed.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Natalie Harp, la 'stampante umana' fedelissima di Trump",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/natalie-harp-la-stampante-umana-fedelissima-di-trump_8cf5dd8d-e333-4729-8aef-63e805b3064f.html"
+      "titolo": "Manovra: sul Superbollo pressing Lega, ma l'emendamento dei relatori è in bilico",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/manovra-sul-superbollo-pressing-lega-ma-lemendamento-dei-relatori-e-in-bilico_a9166030-c168-4b28-aa17-9e99a604dfbb.html"
     }
   ]
 }
