@@ -1,57 +1,57 @@
 {
-  "aggiornato_il": "2026-12-10T23:49:33.243294Z",
+  "aggiornato_il": "2026-12-12T00:16:19.617027Z",
   "sentiment": {
-    "punteggio": 78.8,
+    "punteggio": 75.6,
     "semaforo": "verde",
     "dettaglio": {
       "volatilita": 60,
-      "momentum": 75.0,
+      "momentum": 62.5,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 50453.0,
-      "variazione_1g_pct": 1.38,
-      "variazione_1m_pct": -1.84,
-      "variazione_1a_pct": 15.78,
-      "sopra_media_50gg": true,
-      "sopra_media_200gg": true,
-      "trend": "trend positivo forte"
+      "prezzo": 49788.0,
+      "variazione_1g_pct": -1.32,
+      "variazione_1m_pct": -3.8,
+      "variazione_1a_pct": 14.55,
+      "sopra_media_50gg": false,
+      "sopra_media_200gg": false,
+      "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7046.57,
-      "variazione_1g_pct": -2.91,
-      "variazione_1m_pct": -6.31,
-      "variazione_1a_pct": 2.32,
+      "prezzo": 7066.17,
+      "variazione_1g_pct": 0.28,
+      "variazione_1m_pct": -7.26,
+      "variazione_1a_pct": 2.39,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 656.02,
-      "variazione_1g_pct": 0.43,
-      "variazione_1m_pct": -0.08,
-      "variazione_1a_pct": 13.54,
+      "prezzo": 647.81,
+      "variazione_1g_pct": -1.25,
+      "variazione_1m_pct": -1.6,
+      "variazione_1a_pct": 12.04,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 191.74,
-      "variazione_1g_pct": -3.0,
-      "variazione_1m_pct": -5.95,
-      "variazione_1a_pct": 3.98,
+      "prezzo": 192.16,
+      "variazione_1g_pct": 0.22,
+      "variazione_1m_pct": -6.71,
+      "variazione_1a_pct": 3.81,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 26.23,
-      "variazione_1g_pct": 26.53,
-      "variazione_1m_pct": 34.79,
-      "variazione_1a_pct": 66.33,
+      "prezzo": 23.25,
+      "variazione_1g_pct": -11.36,
+      "variazione_1m_pct": 32.93,
+      "variazione_1a_pct": 56.57,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -61,10 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-10",
-      "valore": 0.15,
-      "valore_anno_fa": 0.59,
-      "variazione": -0.44
+      "data": "2026-12-11",
+      "valore": 0.14,
+      "valore_anno_fa": 0.62,
+      "variazione": -0.48
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -110,53 +110,53 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "O’Leary (Ryanair): «L’Italia vale 100 milioni di passeggeri. Abbasseremo ancora le tariffe»",
-      "link": "https://www.ilsole24ore.com/art/o-leary-ryanair-l-italia-vale-100-milioni-passeggeri-abbasseremo-ancora-tariffe-AJUIrZhC"
+      "titolo": "Lego si ricompra i parchi di Legoland da Blackstone",
+      "link": "https://www.ilsole24ore.com/art/lego-si-ricompra-parchi-legoland-blackstone-AJXYgMjC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Mercedes e sindacati trovano l’accordo: 7 miliardi di investimenti e aumento orario senza aumento salariale",
-      "link": "https://www.ilsole24ore.com/art/mercedes-trova-l-intesa-i-lavoratori-ora-tocca-volkswagen-AJKYkJeC"
+      "titolo": "Borse, Europa in rosso nella settimana della Fed. Milano (-1,3%) limita danni con la difesa. WS contrastata",
+      "link": "https://www.ilsole24ore.com/art/petrolio-crollano-prezzi-brent-scende-sotto-soglia-90-dollari-AJmCfmiC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Il New York Times fa causa a SpaceXSI per il chatbot Grok",
-      "link": "https://www.ilsole24ore.com/art/il-new-york-times-fa-causa-spacexsi-il-chatbot-grok-AJaH9UfC"
+      "titolo": "DeepSeek, la sfida cinese all’Ai verso la Borsa",
+      "link": "https://www.ilsole24ore.com/art/deepseek-sfida-cinese-all-ai-la-borsa-AJLldpiC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Vincent Bollorè schiaffeggiato in tribunale a Parigi",
-      "link": "https://www.ilsole24ore.com/art/vincent-bollore-schiaffeggiato-tribunale-parigi-AJ8sFneC"
+      "titolo": "Il rafforzamento di Xavier Niel lancia Vodafone alla Borsa di Londra",
+      "link": "https://www.ilsole24ore.com/art/il-rafforzamento-xavier-niel-lancia-vodafone-borsa-londra-AJ2HquiC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "LG, attacco hacker alla divisione che produce le batterie per Tesla e GM",
-      "link": "https://www.ilsole24ore.com/art/lg-attacco-hacker-divisione-che-produce-batterie-tesla-e-gm-AJx6NGeC"
+      "titolo": "Birkenstock inciampa in stime prudenti, soci in fuga a Wall Street: -20%",
+      "link": "https://www.ilsole24ore.com/art/birkenstock-inciampa-stime-prudenti-soci-fuga-wall-street-20percento-AJhOdGiC"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Dietrofront sul Superbonus, più fondi per l'IA",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/dietrofront-sul-superbonus-piu-fondi-per-lia_a9989c02-1412-49f4-9bdc-8c6c03cd25fb.html"
+      "titolo": "Il petrolio chiude in forte calo a New York a 77,20 dollari",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/il-petrolio-chiude-in-forte-calo-a-new-york-a-7720-dollari_29811561-9c74-4b9b-9f0a-3906e0178f61.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Leonardo, ok cda ad aumento quota in Avio al 29,9%, 'positivo interesse Iceya'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/leonardo-ok-cda-ad-aumento-quota-in-avio-al-299-positivo-interesse-iceya_d9dd7d2f-2bd2-4f32-89df-aa716b8a3539.html"
+      "titolo": "Violazione dei dati per Ryanair, interessati 500.000 passeggeri",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/violazione-dei-dati-per-ryanair-interessati-500.000-passeggeri_44ed9eec-edbe-4617-9e73-23b2256dbe79.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Nuova bozza condono, sanzioni per i dirigenti che non rispettano tempi su pareri",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_422e0249-0bde-4cdb-a3bd-7d1955472cda.html"
+      "titolo": "Emendamento relatori per Imu precompilata, ma ipotesi parere contrario Mef",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/emendamento-relatori-per-imu-precompilata-ma-ipotesi-parere-contrario-mef_79151a8d-9a97-4b54-9bb0-e2fb53a5c8ce.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Bozza condono, più tutele antisismiche, resta silenzio-assenso su vincoli paesaggio",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/bozza-condono-piu-tutele-antisismiche-resta-silenzio-assenso-su-vincoli-paesaggio_a5b08a36-7567-4b6a-b348-d3f41823d4ed.html"
+      "titolo": "Manovra: relatori, stretta sulla sicurezza per gli acquisti pubblici di IA",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/manovra-relatori-stretta-sulla-sicurezza-per-gli-acquisti-pubblici-di-ia_fbd556b6-51fe-478b-82c6-ccf1169cc9ee.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Manovra: sul Superbollo pressing Lega, ma l'emendamento dei relatori è in bilico",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/manovra-sul-superbollo-pressing-lega-ma-lemendamento-dei-relatori-e-in-bilico_a9166030-c168-4b28-aa17-9e99a604dfbb.html"
+      "titolo": "Il taglio al superbollo vale fino a 300 euro anche per le auto più potenti",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/il-taglio-al-superbollo-vale-fino-a-300-euro-anche-per-le-auto-piu_7926a7ec-a85b-4b50-8669-ffc49302a115.html"
     }
   ]
 }
