@@ -1,21 +1,21 @@
 {
-  "aggiornato_il": "2026-12-12T00:16:19.617027Z",
+  "aggiornato_il": "2026-12-12T22:57:36.228732Z",
   "sentiment": {
-    "punteggio": 75.6,
+    "punteggio": 74.1,
     "semaforo": "verde",
     "dettaglio": {
       "volatilita": 60,
-      "momentum": 62.5,
+      "momentum": 56.25,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49788.0,
-      "variazione_1g_pct": -1.32,
-      "variazione_1m_pct": -3.8,
-      "variazione_1a_pct": 14.55,
+      "prezzo": 49236.0,
+      "variazione_1g_pct": -1.11,
+      "variazione_1m_pct": -5.22,
+      "variazione_1a_pct": 12.66,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
@@ -30,11 +30,11 @@
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 647.81,
-      "variazione_1g_pct": -1.25,
-      "variazione_1m_pct": -1.6,
-      "variazione_1a_pct": 12.04,
-      "sopra_media_50gg": true,
+      "prezzo": 643.67,
+      "variazione_1g_pct": -0.64,
+      "variazione_1m_pct": -2.92,
+      "variazione_1a_pct": 10.72,
+      "sopra_media_50gg": false,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
@@ -135,28 +135,28 @@
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il petrolio chiude in forte calo a New York a 77,20 dollari",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/il-petrolio-chiude-in-forte-calo-a-new-york-a-7720-dollari_29811561-9c74-4b9b-9f0a-3906e0178f61.html"
+      "titolo": "Per i regali di Natale 200-300 euro, ora si scelgono con l'Ia",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/per-i-regali-di-natale-200-300-euro-ora-si-scelgono-con-lia_096dbbdd-770f-4710-86ce-2d11856974ad.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Violazione dei dati per Ryanair, interessati 500.000 passeggeri",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/violazione-dei-dati-per-ryanair-interessati-500.000-passeggeri_44ed9eec-edbe-4617-9e73-23b2256dbe79.html"
+      "titolo": "Supermercati Gs, sciopero a Natale il 23 dicembre. L'azienda chiude anche il 24",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/supermercati-gs-sciopero-a-natale-il-23-dicembre.-azienda-chiude-anche-il-24_eb0e84b7-cf6b-4876-a93e-8afaf521e5a2.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Emendamento relatori per Imu precompilata, ma ipotesi parere contrario Mef",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/emendamento-relatori-per-imu-precompilata-ma-ipotesi-parere-contrario-mef_79151a8d-9a97-4b54-9bb0-e2fb53a5c8ce.html"
+      "titolo": "Il pressing Cisl sulle pensioni, 'avanti con il Patto sociale'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/il-pressing-cisl-sulle-pensioni-avanti-con-il-patto-sociale_9b562d42-c401-46e5-869b-1e7a37198cd2.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Manovra: relatori, stretta sulla sicurezza per gli acquisti pubblici di IA",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/manovra-relatori-stretta-sulla-sicurezza-per-gli-acquisti-pubblici-di-ia_fbd556b6-51fe-478b-82c6-ccf1169cc9ee.html"
+      "titolo": "Per i regali di Natale 200-300 euro, ora si scelgono con l'Ia",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/per-i-regali-di-natale-200-300-euro-ora-si-scelgono-con-lia_c17455b4-e73a-463b-ae8b-502d8d9eb7d1.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il taglio al superbollo vale fino a 300 euro anche per le auto più potenti",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/il-taglio-al-superbollo-vale-fino-a-300-euro-anche-per-le-auto-piu_7926a7ec-a85b-4b50-8669-ffc49302a115.html"
+      "titolo": "Sciopero nei supermercati Gs (ex Carrefour) il 23 dicembre, allarme occupazione",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/sciopero-nei-supermercati-gs-ex-carrefour-il-23-dicembre-allarme-occupazione_34c7bf7f-610c-436c-a40d-ac5ca1607587.html"
     }
   ]
 }
