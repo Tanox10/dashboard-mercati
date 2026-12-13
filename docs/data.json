@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-12T22:57:36.228732Z",
+  "aggiornato_il": "2026-12-13T22:40:58.707078Z",
   "sentiment": {
     "punteggio": 74.1,
     "semaforo": "verde",
@@ -110,8 +110,8 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Lego si ricompra i parchi di Legoland da Blackstone",
-      "link": "https://www.ilsole24ore.com/art/lego-si-ricompra-parchi-legoland-blackstone-AJXYgMjC"
+      "titolo": "Johnson (American Airlines): «Il modello low cost negli Usa ha perso la sua forza competitiva»",
+      "link": "https://www.ilsole24ore.com/art/johnson-american-airlines-il-modello-low-cost-usa-ha-perso-sua-forza-competitiva-AJ3sf6jC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -135,28 +135,28 @@
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Per i regali di Natale 200-300 euro, ora si scelgono con l'Ia",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/per-i-regali-di-natale-200-300-euro-ora-si-scelgono-con-lia_096dbbdd-770f-4710-86ce-2d11856974ad.html"
+      "titolo": "Come cambia l'emendamento sul condono",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/13/come-cambia-lemendamento-sul-condono_a4f1eb0a-9adc-47c0-8d89-aeb6650e1c0f.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Supermercati Gs, sciopero a Natale il 23 dicembre. L'azienda chiude anche il 24",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/supermercati-gs-sciopero-a-natale-il-23-dicembre.-azienda-chiude-anche-il-24_eb0e84b7-cf6b-4876-a93e-8afaf521e5a2.html"
+      "titolo": "Countdown per la rottamazione di multe e tasse comunali, si paga l'Imu",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/13/countdown-per-la-rottamazione-di-multe-e-tasse-comunali-si-paga-limu_f470b6ba-18e0-4b38-8a6d-5694b2297d46.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il pressing Cisl sulle pensioni, 'avanti con il Patto sociale'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/il-pressing-cisl-sulle-pensioni-avanti-con-il-patto-sociale_9b562d42-c401-46e5-869b-1e7a37198cd2.html"
+      "titolo": ">>>ANSA/ La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/13/ansa-la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del_6a1213cf-c5d8-4747-9c1b-84002175feff.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Per i regali di Natale 200-300 euro, ora si scelgono con l'Ia",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/per-i-regali-di-natale-200-300-euro-ora-si-scelgono-con-lia_c17455b4-e73a-463b-ae8b-502d8d9eb7d1.html"
+      "titolo": "La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Sciopero nei supermercati Gs (ex Carrefour) il 23 dicembre, allarme occupazione",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/12/sciopero-nei-supermercati-gs-ex-carrefour-il-23-dicembre-allarme-occupazione_34c7bf7f-610c-436c-a40d-ac5ca1607587.html"
+      "titolo": "Ultima chiamata per la rottamazione di multe e Tari, si paga l'Imu",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html"
     }
   ]
 }
