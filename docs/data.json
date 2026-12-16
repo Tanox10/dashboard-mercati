@@ -1,57 +1,57 @@
 {
-  "aggiornato_il": "2026-12-16T02:50:58.306324Z",
+  "aggiornato_il": "2026-12-16T17:50:02.394078Z",
   "sentiment": {
-    "punteggio": 74.1,
+    "punteggio": 72.5,
     "semaforo": "verde",
     "dettaglio": {
       "volatilita": 60,
-      "momentum": 56.25,
+      "momentum": 50.0,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49258.0,
-      "variazione_1g_pct": 0.04,
-      "variazione_1m_pct": -5.02,
-      "variazione_1a_pct": 13.2,
+      "prezzo": 48261.02,
+      "variazione_1g_pct": -0.87,
+      "variazione_1m_pct": -6.33,
+      "variazione_1a_pct": 9.71,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 6893.46,
-      "variazione_1g_pct": -1.3,
-      "variazione_1m_pct": -8.84,
-      "variazione_1a_pct": 1.13,
+      "prezzo": 6947.9,
+      "variazione_1g_pct": 0.79,
+      "variazione_1m_pct": -6.32,
+      "variazione_1a_pct": 2.17,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 642.16,
-      "variazione_1g_pct": -0.23,
-      "variazione_1m_pct": -3.31,
-      "variazione_1a_pct": 11.05,
+      "prezzo": 629.03,
+      "variazione_1g_pct": -0.89,
+      "variazione_1m_pct": -5.02,
+      "variazione_1a_pct": 8.49,
       "sopra_media_50gg": false,
-      "sopra_media_200gg": true,
+      "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": NaN,
-      "variazione_1g_pct": NaN,
-      "variazione_1m_pct": NaN,
-      "variazione_1a_pct": NaN,
+      "prezzo": 187.7,
+      "variazione_1g_pct": 0.48,
+      "variazione_1m_pct": -6.05,
+      "variazione_1a_pct": 3.14,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 25.4,
-      "variazione_1g_pct": 3.21,
-      "variazione_1m_pct": 31.61,
-      "variazione_1a_pct": 53.94,
+      "prezzo": 24.24,
+      "variazione_1g_pct": -4.57,
+      "variazione_1m_pct": 5.81,
+      "variazione_1a_pct": 47.09,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -110,8 +110,8 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Johnson (American Airlines): «Il modello low cost negli Usa ha perso la sua forza competitiva»",
-      "link": "https://www.ilsole24ore.com/art/johnson-american-airlines-il-modello-low-cost-usa-ha-perso-sua-forza-competitiva-AJ3sf6jC"
+      "titolo": "Inwit, i soci in una newco: verso il delisting nel 2027",
+      "link": "https://www.ilsole24ore.com/art/inwit-soci-una-newco-il-delisting-2027-AJd0F6mC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -120,43 +120,43 @@
     },
     {
       "fonte": "Il Sole 24 Ore",
+      "titolo": "Ford: nessun ritiro dall’Europa, «alleanze la chiave strategica»",
+      "link": "https://www.ilsole24ore.com/art/ford-nessun-ritiro-dall-europa-alleanze-chiave-strategica-AJO9JEnC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi",
+      "link": "https://www.ilsole24ore.com/art/nvidia-dimezza-capitalizzazione-massimi-storici-e-brucia-2900-miliardi-AJ6bUSnC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
       "titolo": "Volkswagen deve 1,2 miliardi di dollari al fisco indiano",
       "link": "https://www.ilsole24ore.com/art/volkswagen-deve-12-miliardi-dollari-fisco-indiano-AJClIelC"
     },
     {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "AstraZeneca verso l’acquisizione di Rhythm Pharmaceuticals per 10,5 miliardi",
-      "link": "https://www.ilsole24ore.com/art/astrazeneca-l-acquisizione-rhythm-pharmaceuticals-105-miliardi-AJNabRlC"
-    },
-    {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "A Francoforte Puma crolla dopo allarme su perdite 2026 causa partner Usa",
-      "link": "https://www.ilsole24ore.com/art/a-francoforte-puma-crolla-allarme-perdite-2026-causa-partner-usa-AJM0TblC"
+      "fonte": "ANSA Economia",
+      "titolo": "Il prezzo del gas scende a 67,74 euro, ai minimi da agosto scorso",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Borsa: Tokyo, apertura in ribasso (-1,35%)",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html"
+      "titolo": "Leo Dell'Orco, scelte realtà di prestigio come indicato da Armani nel testamento'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html"
+      "titolo": "Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Emendamento governo cancella l'aumento dell'Ires per banche e assicurazioni",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-cancella-laumento-dellires-per-banche-e-assicurazioni_c536a3b0-0383-4e23-b249-c84b4695fcbb.html"
+      "titolo": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Emendamento governo, prorogato iperammortamento, per investimenti fino a giugno 2029",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-prorogato-iperammortamento-per-investimenti-fino-a-giugno-2029_144443cd-d8e8-47d6-a3ff-5f83a4981695.html"
-    },
-    {
-      "fonte": "ANSA Economia",
-      "titolo": "Emendamento governo, card anziani una tantum con la pensione, fondi residui a sanità",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/15/emendamento-governo-card-anziani-una-tantum-con-la-pensione-fondi-residui_eb248c37-007d-45c9-a309-e63240a337c8.html"
+      "titolo": "Lo spread tra Btp e Bund chiude in rialzo a 013 punti",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_9b794334-407f-4b59-a678-0d4345062d95.html"
     }
   ]
 }
