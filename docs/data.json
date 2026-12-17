@@ -1,57 +1,57 @@
 {
-  "aggiornato_il": "2026-12-16T17:50:02.394078Z",
+  "aggiornato_il": "2026-12-17T14:01:31.654928Z",
   "sentiment": {
-    "punteggio": 72.5,
+    "punteggio": 74.1,
     "semaforo": "verde",
     "dettaglio": {
       "volatilita": 60,
-      "momentum": 50.0,
+      "momentum": 56.25,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 48261.02,
-      "variazione_1g_pct": -0.87,
-      "variazione_1m_pct": -6.33,
-      "variazione_1a_pct": 9.71,
+      "prezzo": 49004.84,
+      "variazione_1g_pct": 1.54,
+      "variazione_1m_pct": -3.62,
+      "variazione_1a_pct": 11.12,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 6947.9,
-      "variazione_1g_pct": 0.79,
-      "variazione_1m_pct": -6.32,
-      "variazione_1a_pct": 2.17,
+      "prezzo": 6974.08,
+      "variazione_1g_pct": 1.17,
+      "variazione_1m_pct": -5.97,
+      "variazione_1a_pct": 2.56,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 629.03,
-      "variazione_1g_pct": -0.89,
-      "variazione_1m_pct": -5.02,
-      "variazione_1a_pct": 8.49,
+      "prezzo": 633.87,
+      "variazione_1g_pct": 0.77,
+      "variazione_1m_pct": -2.59,
+      "variazione_1a_pct": 9.33,
       "sopra_media_50gg": false,
-      "sopra_media_200gg": false,
+      "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 187.7,
-      "variazione_1g_pct": 0.48,
-      "variazione_1m_pct": -6.05,
-      "variazione_1a_pct": 3.14,
+      "prezzo": 188.06,
+      "variazione_1g_pct": 0.67,
+      "variazione_1m_pct": -5.86,
+      "variazione_1a_pct": 3.34,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 24.24,
-      "variazione_1g_pct": -4.57,
-      "variazione_1m_pct": 5.81,
-      "variazione_1a_pct": 47.09,
+      "prezzo": 22.23,
+      "variazione_1g_pct": -6.48,
+      "variazione_1m_pct": -12.69,
+      "variazione_1a_pct": 26.16,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
@@ -61,26 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-15",
-      "valore": 0.17,
+      "data": "2026-12-16",
+      "valore": 0.19,
       "valore_anno_fa": 0.67,
-      "variazione": -0.5
-    },
-    {
-      "nome": "Inflazione USA (CPI annuo)",
-      "unita": "%",
-      "valore": 3.73,
-      "valore_anno_fa": null,
-      "variazione": null,
-      "data": "2026-11-01"
-    },
-    {
-      "nome": "Disoccupazione USA",
-      "unita": "%",
-      "data": "2026-11-01",
-      "valore": 4.0,
-      "valore_anno_fa": 4.5,
-      "variazione": -0.5
+      "variazione": -0.48
     },
     {
       "nome": "Debito/PIL USA",
@@ -110,13 +94,8 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Inwit, i soci in una newco: verso il delisting nel 2027",
-      "link": "https://www.ilsole24ore.com/art/inwit-soci-una-newco-il-delisting-2027-AJd0F6mC"
-    },
-    {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse, rally di Natale a rischio. A WS Dj -1,6%, Nvidia -3%. Europa in rosso con Milano a -1%",
-      "link": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-martedi-19-dicembre-2026-AJiRWWmC"
+      "titolo": "La stretta Bce scontata dalle Borse europee, future Usa ancora in rialzo",
+      "link": "https://www.ilsole24ore.com/art/borse-asia-positiva-il-rally-tech-wall-street-petrolio-rialzo-AJiQqfoC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -134,29 +113,34 @@
       "link": "https://www.ilsole24ore.com/art/volkswagen-deve-12-miliardi-dollari-fisco-indiano-AJClIelC"
     },
     {
-      "fonte": "ANSA Economia",
-      "titolo": "Il prezzo del gas scende a 67,74 euro, ai minimi da agosto scorso",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html"
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "AstraZeneca verso l’acquisizione di Rhythm Pharmaceuticals per 10,5 miliardi",
+      "link": "https://www.ilsole24ore.com/art/astrazeneca-l-acquisizione-rhythm-pharmaceuticals-105-miliardi-AJNabRlC"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Leo Dell'Orco, scelte realtà di prestigio come indicato da Armani nel testamento'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html"
+      "titolo": "Erika Guerri nuovo segretario generale dell'Antitrust",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/erika-guerri-nuovo-segretario-generale-dellantitrust_2c5c0a13-b997-4339-bd36-14496b7959fa.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html"
+      "titolo": "Il gas naturale sale supera i 69 euro sulla piazza Ttf di Amsterdam",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-naturale-sale-supera-i-69-euro-sulla-piazza-ttf-di-amsterdam_be6890f2-7bc6-4e11-8180-47f7a489db96.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html"
+      "titolo": "Manifatture Sigaro Toscano, nel 2026 coinvolti 250 produttori nazionali",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manifatture-sigaro-toscano-nel-2026-coinvolti-250-produttori-nazionali_bd87e5d4-bdb2-4fc5-9839-3d755864235a.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Lo spread tra Btp e Bund chiude in rialzo a 013 punti",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_9b794334-407f-4b59-a678-0d4345062d95.html"
+      "titolo": "Abi, nuove proposte metodologiche per le valutazioni immobiliari",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/abi-nuove-proposte-metodologiche-per-le-valutazioni-immobiliari_cea7a4d0-606e-480c-a735-eced5210742f.html"
+    },
+    {
+      "fonte": "ANSA Economia",
+      "titolo": "Mutui e prestiti più cari, ma conti di deposito più remunerativi",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/mutui-e-prestiti-piu-cari-ma-conti-di-deposito-piu-remunerativi_eb598a94-5e2e-4801-954c-735ae82a320f.html"
     }
   ]
 }
