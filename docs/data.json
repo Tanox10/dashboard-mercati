@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-17T14:01:31.654928Z",
+  "aggiornato_il": "2026-12-18T13:41:40.427920Z",
   "sentiment": {
     "punteggio": 74.1,
     "semaforo": "verde",
@@ -12,47 +12,47 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49004.84,
-      "variazione_1g_pct": 1.54,
-      "variazione_1m_pct": -3.62,
-      "variazione_1a_pct": 11.12,
+      "prezzo": 49376.76,
+      "variazione_1g_pct": 0.27,
+      "variazione_1m_pct": -1.59,
+      "variazione_1a_pct": 11.05,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 6974.08,
-      "variazione_1g_pct": 1.17,
-      "variazione_1m_pct": -5.97,
-      "variazione_1a_pct": 2.56,
+      "prezzo": 7196.6,
+      "variazione_1g_pct": 3.19,
+      "variazione_1m_pct": -1.96,
+      "variazione_1a_pct": 7.07,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 633.87,
-      "variazione_1g_pct": 0.77,
-      "variazione_1m_pct": -2.59,
-      "variazione_1a_pct": 9.33,
+      "prezzo": 640.13,
+      "variazione_1g_pct": 0.56,
+      "variazione_1m_pct": -0.61,
+      "variazione_1a_pct": 9.36,
       "sopra_media_50gg": false,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 188.06,
-      "variazione_1g_pct": 0.67,
-      "variazione_1m_pct": -5.86,
-      "variazione_1a_pct": 3.34,
+      "prezzo": 193.52,
+      "variazione_1g_pct": 2.9,
+      "variazione_1m_pct": -2.09,
+      "variazione_1a_pct": 7.45,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 22.23,
-      "variazione_1g_pct": -6.48,
-      "variazione_1m_pct": -12.69,
-      "variazione_1a_pct": 26.16,
-      "sopra_media_50gg": true,
+      "prezzo": 20.76,
+      "variazione_1g_pct": 1.86,
+      "variazione_1m_pct": -15.47,
+      "variazione_1a_pct": 23.06,
+      "sopra_media_50gg": false,
       "sopra_media_200gg": true,
       "trend": "trend positivo forte"
     }
@@ -61,18 +61,34 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-16",
-      "valore": 0.19,
+      "data": "2026-12-17",
+      "valore": 0.18,
       "valore_anno_fa": 0.67,
-      "variazione": -0.48
+      "variazione": -0.49
+    },
+    {
+      "nome": "Inflazione USA (CPI annuo)",
+      "unita": "%",
+      "valore": 3.73,
+      "valore_anno_fa": null,
+      "variazione": null,
+      "data": "2026-11-01"
+    },
+    {
+      "nome": "Disoccupazione USA",
+      "unita": "%",
+      "data": "2026-11-01",
+      "valore": 4.0,
+      "valore_anno_fa": 4.5,
+      "variazione": -0.5
     },
     {
       "nome": "Debito/PIL USA",
       "unita": "%",
-      "data": "2026-04-01",
-      "valore": 121.18773,
-      "valore_anno_fa": 118.22156,
-      "variazione": 2.97
+      "data": "2026-07-01",
+      "valore": 121.52583,
+      "valore_anno_fa": 120.70865,
+      "variazione": 0.82
     },
     {
       "nome": "Inflazione Eurozona (HICP)",
@@ -94,7 +110,7 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "La stretta Bce scontata dalle Borse europee, future Usa ancora in rialzo",
+      "titolo": "Borse, prove tecniche di rally natalizio. La stella dei tech illumina Milano (+2%), vola il Nasdaq",
       "link": "https://www.ilsole24ore.com/art/borse-asia-positiva-il-rally-tech-wall-street-petrolio-rialzo-AJiQqfoC"
     },
     {
@@ -109,38 +125,38 @@
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Volkswagen deve 1,2 miliardi di dollari al fisco indiano",
-      "link": "https://www.ilsole24ore.com/art/volkswagen-deve-12-miliardi-dollari-fisco-indiano-AJClIelC"
+      "titolo": "Igd sale al 100% di Fondo Juice e riceve un’offerta da 109 milioni per quattro centri commerciali",
+      "link": "https://www.ilsole24ore.com/art/igd-sale-100percento-fondo-juice-e-riceve-un-offerta-109-milioni-quattro-centri-commerciali-AJPpXvpC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "AstraZeneca verso l’acquisizione di Rhythm Pharmaceuticals per 10,5 miliardi",
-      "link": "https://www.ilsole24ore.com/art/astrazeneca-l-acquisizione-rhythm-pharmaceuticals-105-miliardi-AJNabRlC"
+      "titolo": "FlowPay, ok di Bankitalia a operare come Istituto moneta elettronica",
+      "link": "https://www.ilsole24ore.com/art/flowpay-ok-bankitalia-operare-come-istituto-moneta-elettronica-AJPKuQpC"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Erika Guerri nuovo segretario generale dell'Antitrust",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/erika-guerri-nuovo-segretario-generale-dellantitrust_2c5c0a13-b997-4339-bd36-14496b7959fa.html"
+      "titolo": "Un polo per la nautica nell'ex arsenale militare di La Maddalena",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/un-polo-per-la-nautica-nellex-arsenale-militare-di-la-maddalena_f7a87e1e-d073-44d3-9c88-caf6677fe68c.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il gas naturale sale supera i 69 euro sulla piazza Ttf di Amsterdam",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-gas-naturale-sale-supera-i-69-euro-sulla-piazza-ttf-di-amsterdam_be6890f2-7bc6-4e11-8180-47f7a489db96.html"
+      "titolo": "A Fincantieri contratto da 1,2 miliardi per 4 navi della Us Navy",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/a-fincantieri-contratto-da-12-miliardi-per-4-navi-della-us-navy_6a178812-2526-4ac9-b0b0-72b346dbd9ed.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Manifatture Sigaro Toscano, nel 2026 coinvolti 250 produttori nazionali",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manifatture-sigaro-toscano-nel-2026-coinvolti-250-produttori-nazionali_bd87e5d4-bdb2-4fc5-9839-3d755864235a.html"
+      "titolo": "Abi Liguria e Autorità portuale a confronto su opere e scenari finanziari",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/abi-liguria-e-autorita-portuale-a-confronto-su-opere-e-scenari-finanziari_10e17df6-52f0-422f-9100-90afea61b1fc.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Abi, nuove proposte metodologiche per le valutazioni immobiliari",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/abi-nuove-proposte-metodologiche-per-le-valutazioni-immobiliari_cea7a4d0-606e-480c-a735-eced5210742f.html"
+      "titolo": "Bozza decreto Milleproroghe, 17 articoli dal Pnrr alla carta d'identità cartacea",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_26439588-07a4-4d2e-89ca-9284c56fa194.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Mutui e prestiti più cari, ma conti di deposito più remunerativi",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/mutui-e-prestiti-piu-cari-ma-conti-di-deposito-piu-remunerativi_eb598a94-5e2e-4801-954c-735ae82a320f.html"
+      "titolo": "Borsa: l'Europa sale con energia e banche, Milano +0,3%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-leuropa-sale-con-energia-e-banche-milano-03_bebeebd3-73be-43c0-8dbb-7c625f0d1bb7.html"
     }
   ]
 }
