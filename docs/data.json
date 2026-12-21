@@ -1,60 +1,60 @@
 {
-  "aggiornato_il": "2026-12-20T13:06:01.155914Z",
+  "aggiornato_il": "2026-12-21T16:43:03.630577Z",
   "sentiment": {
-    "punteggio": 84.1,
+    "punteggio": 88.8,
     "semaforo": "verde",
     "dettaglio": {
       "volatilita": 100,
-      "momentum": 56.25,
+      "momentum": 75.0,
       "curva_rendimenti": 80,
       "inflazione": 100.0
     }
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 49774.0,
-      "variazione_1g_pct": 1.08,
-      "variazione_1m_pct": -0.8,
-      "variazione_1a_pct": 11.94,
-      "sopra_media_50gg": false,
-      "sopra_media_200gg": false,
+      "prezzo": 50363.32,
+      "variazione_1g_pct": 1.18,
+      "variazione_1m_pct": 3.41,
+      "variazione_1a_pct": 12.52,
+      "sopra_media_50gg": true,
+      "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7301.33,
-      "variazione_1g_pct": 1.46,
-      "variazione_1m_pct": -0.3,
-      "variazione_1a_pct": 7.77,
+      "prezzo": 7333.7,
+      "variazione_1g_pct": 0.44,
+      "variazione_1m_pct": 6.13,
+      "variazione_1a_pct": 7.3,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 643.73,
-      "variazione_1g_pct": 1.13,
-      "variazione_1m_pct": -0.05,
-      "variazione_1a_pct": 9.97,
-      "sopra_media_50gg": false,
+      "prezzo": 647.06,
+      "variazione_1g_pct": 0.52,
+      "variazione_1m_pct": 3.42,
+      "variazione_1a_pct": 10.14,
+      "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 195.71,
-      "variazione_1g_pct": 1.13,
-      "variazione_1m_pct": -0.48,
-      "variazione_1a_pct": 7.85,
+      "prezzo": 196.75,
+      "variazione_1g_pct": 0.53,
+      "variazione_1m_pct": 5.54,
+      "variazione_1a_pct": 7.54,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 17.39,
-      "variazione_1g_pct": -14.67,
-      "variazione_1m_pct": -29.19,
-      "variazione_1a_pct": 3.08,
+      "prezzo": 17.56,
+      "variazione_1g_pct": 0.98,
+      "variazione_1m_pct": -51.07,
+      "variazione_1a_pct": 17.77,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
-      "trend": "trend positivo"
+      "trend": "trend positivo forte"
     }
   },
   "macro": [
@@ -110,8 +110,8 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "PepsiCo ora serve la frittata spagnola ma al momento non sbanca il mercato",
-      "link": "https://www.ilsole24ore.com/art/pepsico-ora-serve-frittata-spagnola-ma-momento-non-sbanca-mercato-AJUtjTqC"
+      "titolo": "Bff, aumento di capitale da 400 mln con Cerberus, Jc Flowers e Amco",
+      "link": "https://www.ilsole24ore.com/art/bff-aumento-capitale-400mln-cerberus-jc-flowers-e-amco-ok-nuovo-piano-AJ4t2rsC"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -120,43 +120,43 @@
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Nike manca il rilancio: vendite e titolo in ribasso",
-      "link": "https://www.ilsole24ore.com/art/nike-manca-rilancio-vendite-e-titolo-ribasso-AJ4BdJqC"
+      "titolo": "OpenAi: agenti fuori controllo organizzano matrimoni virtuali e fanno una «figlia»",
+      "link": "https://www.ilsole24ore.com/art/openai-agenti-fuori-controllo-organizzano-matrimoni-virtuali-e-fanno-figlia-AJjBntsC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Stellantis resta sotto pressione, preoccupano debito e bond",
-      "link": "https://www.ilsole24ore.com/art/stellantis-resta-sotto-pressione-preoccupano-debito-e-bond-AJGL31pC"
+      "titolo": "Sfr, accordo da 20,35 miliardi per la vendita e test per le Tlc in Europa",
+      "link": "https://www.ilsole24ore.com/art/sfr-accordo-2035-miliardi-la-vendita-e-test-le-tlc-europa-AJ9ATMrC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Le utility pagano la stretta del governo sulle concessioni idroelettriche",
-      "link": "https://www.ilsole24ore.com/art/le-utility-pagano-stretta-governo-concessioni-idroelettriche-AJYil2pC"
+      "titolo": "Borse, così il rally di Natale batte le tre streghe",
+      "link": "https://www.ilsole24ore.com/art/borse-cosi-rally-natale-batte-tre-streghe-AJv6tjqC"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_783d76c2-39ee-4f91-9465-4a5e67aba7a6.html"
+      "titolo": "Confcooperative, con l'inflazione la spesa per cenone di Natale a 3,9 miliardi",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/confcooperative-con-linflazione-la-spesa-per-cenone-di-natale-a-39-miliardi_26c34e6e-b0f4-4060-9966-13f878542a43.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Coldiretti, gli Usa legalizzano i tarocchi del made in Italy, von der Leyen complice",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/coldiretti-gli-usa-legalizzano-i-tarocchi-del-made-in-italy-von-der_a783d4aa-e114-4a42-b5ac-9c2d5ac3c5b8.html"
+      "titolo": "Italian Sea Group va a Sri. Il Tribunale stoppa Sanlorenzo",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/italian-sea-group-va-a-sri.-il-tribunale-stoppa-sanlorenzo_8ea73935-f347-4344-80a1-51cf72783e88.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Fisco sempre più digitale, dalla precompilata all'Ia",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/fisco-sempre-piu-digitale-dalla-precompilata-allia_03b543d4-81c7-4de8-8d24-c1c3b9aa8ccd.html"
+      "titolo": "Ex Ilva, sindacati 'riorganizzare turni Cornigliano per risparmiare su costi energia'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/ex-ilva-sindacati-riorganizzare-turni-cornigliano-per-risparmiare-su-costi-energia_5164fde5-ee68-4364-9d66-5a3295adb3d3.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Zurino, Farm Bill Usa? 'La concorrenza è libera. L'origine non è in vendita'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/zurino-farm-bill-usa-la-concorrenza-e-libera.-lorigine-non-e-in-vendita_a8039bb4-dcbd-457a-b9f0-c0ff6d1a4698.html"
+      "titolo": "Borsa: Europa sale con Wall Street e spera in mini rally di fine anno, Milano +0,9%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-europa-sale-con-wall-street-e-spera-in-mini-rally-di-fine_0cb7e446-4dff-4e95-a5ed-b4af8d4231a2.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Italian Sea Group, attesa domani la risposta del Tribunale all'offerta Sanlorenzo",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/italian-sea-group-attesa-domani-la-risposta-del-tribunale-allofferta-sanlorenzo_cdab53a6-fdc0-47fc-aa62-46eddd1add9b.html"
+      "titolo": "Enea, fattura energetica italiana 2026 oltre i 60 miliardi di euro (+32%)",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/enea-fattura-energetica-italiana-2026-oltre-i-60-miliardi-di-euro-32_ad0fadb7-592e-4b1c-ba2a-7cfeebd400bf.html"
     }
   ]
 }
