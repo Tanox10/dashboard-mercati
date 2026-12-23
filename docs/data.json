@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-22T14:50:41.829834Z",
+  "aggiornato_il": "2026-12-23T14:42:12.312482Z",
   "sentiment": {
     "punteggio": 88.8,
     "semaforo": "verde",
@@ -12,46 +12,46 @@
   },
   "mercati": {
     "FTSE MIB (Italia)": {
-      "prezzo": 50736.72,
-      "variazione_1g_pct": 0.8,
-      "variazione_1m_pct": 4.17,
-      "variazione_1a_pct": 13.77,
+      "prezzo": 51218.18,
+      "variazione_1g_pct": 1.75,
+      "variazione_1m_pct": 4.48,
+      "variazione_1a_pct": 14.82,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "S&P 500 (USA)": {
-      "prezzo": 7305.94,
-      "variazione_1g_pct": -0.59,
-      "variazione_1m_pct": 5.72,
-      "variazione_1a_pct": 6.21,
+      "prezzo": 7340.56,
+      "variazione_1g_pct": -0.12,
+      "variazione_1m_pct": 1.43,
+      "variazione_1a_pct": 6.23,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "Stoxx 600 (Eurozona)": {
-      "prezzo": 650.14,
-      "variazione_1g_pct": 0.47,
-      "variazione_1m_pct": 3.91,
-      "variazione_1a_pct": 10.8,
+      "prezzo": 657.83,
+      "variazione_1g_pct": 1.66,
+      "variazione_1m_pct": 3.27,
+      "variazione_1a_pct": 11.74,
       "sopra_media_50gg": true,
       "sopra_media_200gg": true,
       "trend": "trend positivo"
     },
     "MSCI World ETF": {
-      "prezzo": 196.49,
-      "variazione_1g_pct": -0.38,
-      "variazione_1m_pct": 5.41,
-      "variazione_1a_pct": 6.76,
+      "prezzo": 197.44,
+      "variazione_1g_pct": 0.1,
+      "variazione_1m_pct": 1.67,
+      "variazione_1a_pct": 6.75,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo"
     },
     "VIX (volatilitÃ  USA)": {
-      "prezzo": 17.75,
-      "variazione_1g_pct": 4.41,
-      "variazione_1m_pct": -50.54,
-      "variazione_1a_pct": 26.07,
+      "prezzo": 17.36,
+      "variazione_1g_pct": 2.12,
+      "variazione_1m_pct": -34.79,
+      "variazione_1a_pct": 24.0,
       "sopra_media_50gg": false,
       "sopra_media_200gg": false,
       "trend": "trend positivo forte"
@@ -61,10 +61,10 @@
     {
       "nome": "Spread rendimenti USA 10Y-2Y",
       "unita": "punti %",
-      "data": "2026-12-21",
-      "valore": 0.16,
+      "data": "2026-12-22",
+      "valore": 0.17,
       "valore_anno_fa": 0.73,
-      "variazione": -0.57
+      "variazione": -0.56
     },
     {
       "nome": "Inflazione USA (CPI annuo)",
@@ -86,9 +86,9 @@
       "nome": "Debito/PIL USA",
       "unita": "%",
       "data": "2026-07-01",
-      "valore": 121.52583,
+      "valore": 121.48319,
       "valore_anno_fa": 120.70865,
-      "variazione": 0.82
+      "variazione": 0.77
     },
     {
       "nome": "Inflazione Eurozona (HICP)",
@@ -110,53 +110,53 @@
   "news": [
     {
       "fonte": "Il Sole 24 Ore",
+      "titolo": "Anthropic in soccorso dei Bitcoin: i portafogli potrebbero resistere al quantum",
+      "link": "https://www.ilsole24ore.com/art/anthropic-soccorso-bitcoin-portafogli-potrebbero-resistere-quantum-AJvao3uC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
+      "titolo": "Borse, l'Europa consolida il rally di Natale. Inflazione Usa al 3,8%, sopra le stime",
+      "link": "https://www.ilsole24ore.com/art/borse-asiatiche-calo-le-nuove-regole-usa-sull-export-chip-AJ97nzuC"
+    },
+    {
+      "fonte": "Il Sole 24 Ore",
       "titolo": "Mps, da Benetton e Delfin prime maxi adesioni all’Opas",
       "link": "https://www.ilsole24ore.com/art/mps-benetton-e-delfin-prime-maxi-adesioni-all-opas-AJuxsltC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Borse, la guerra dei chip pesa sul tech ma non rovina il rally di Natale",
-      "link": "https://www.ilsole24ore.com/art/borse-asiatiche-all-insegna-cautela-AJnQzwtC"
+      "titolo": "Radiant verso la liquidazione dopo la presunta maxi frode",
+      "link": "https://www.ilsole24ore.com/art/radiant-la-liquidazione-la-presunta-maxi-frode-AJEHTduC"
     },
     {
       "fonte": "Il Sole 24 Ore",
-      "titolo": "Bff, aumento di capitale da 400 mln con Cerberus, Jc Flowers e Amco",
-      "link": "https://www.ilsole24ore.com/art/bff-aumento-capitale-400mln-cerberus-jc-flowers-e-amco-ok-nuovo-piano-AJ4t2rsC"
-    },
-    {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "OpenAi: agenti fuori controllo organizzano matrimoni virtuali e fanno una «figlia»",
-      "link": "https://www.ilsole24ore.com/art/openai-agenti-fuori-controllo-organizzano-matrimoni-virtuali-e-fanno-figlia-AJjBntsC"
-    },
-    {
-      "fonte": "Il Sole 24 Ore",
-      "titolo": "Sfr, accordo da 20,35 miliardi per la vendita e test per le Tlc in Europa",
-      "link": "https://www.ilsole24ore.com/art/sfr-accordo-2035-miliardi-la-vendita-e-test-le-tlc-europa-AJ9ATMrC"
+      "titolo": "Ifis cede a Hoist Finance il 75% dei suoi Npl per 1 miliardo",
+      "link": "https://www.ilsole24ore.com/art/ifis-cede-hoist-finance-75percento-suoi-npl-1-miliardo-AJe5VbuC"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Wall Street apre contrastata dopo l'approvazione delle norme su export chip",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/wall-street-apre-contrastata-dopo-lapprovazione-delle-norme-su-export-chip_4ed5325f-981e-4097-957b-495521d6e24e.html"
+      "titolo": "Toyota aumenta la produzione globale 2027 del 3% a 10 milioni di veicoli",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/toyota-aumenta-la-produzione-globale-2027-del-3-a-10-milioni-di-veicoli_783a4126-2e03-47ec-bef7-44173ca66ddb.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Manovra, Marevivo: 'risorse sul mare solo per la pesca'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/manovra-marevivo-risorse-sul-mare-solo-per-la-pesca_c08944bb-47ec-48e7-872e-41028d0cf7ba.html"
+      "titolo": "Wall Street apre contrastata, Dj +0,13%, Nasdaq -0,24%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/wall-street-apre-contrastata-dj-013-nasdaq-024_a02887fd-1a09-454b-b6b5-bb1cf3066c7c.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Niel scommette su Vodafone, acquista nuova tranche di opzioni",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/niel-scommette-su-vodafone-acquista-nuova-tranche-di-opzioni_5febe4b2-d252-423f-85d4-021d5e7b1f70.html"
+      "titolo": "Sace compie mezzo secolo, '50 anni al fianco delle imprese italiane'",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/sace-compie-mezzo-secolo-50-anni-al-fianco-delle-imprese-italiane_b3e4479a-a060-4d99-8ae9-bfbf48300d26.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Il petrolio in rialzo a New York a 84,92 dollari",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/il-petrolio-in-rialzo-a-new-york-a-8492-dollari_dd31e072-4d7a-4f0b-8598-13190ebba190.html"
+      "titolo": "Borsa: l'Europa sale, future Usa positivi dopo l'inflazione, Milano +1,1%",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-leuropa-sale-future-usa-positivi-dopo-linflazione-milano-11_aa0069b5-0f25-4770-acd0-1d199e8ab00c.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Aran, nel 2017-2026 retribuzioni pubblici +18,1%, ma restano sotto inflazione",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/aran-nel-2017-2026-retribuzioni-pubblici-181-ma-restano-sotto-inflazione_f3c13768-41e6-4f0b-b4f5-9cbc4420ee0e.html"
+      "titolo": "Il gas di nuovo sui livelli dello scorso mese di agosto a 67 euro",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-gas-di-nuovo-sui-livelli-dello-scorso-mese-di-agosto-a-67-euro_208c1125-bb13-4af1-a506-b69fe3c38cd8.html"
     }
   ]
 }
