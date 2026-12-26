@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-25T14:35:07.422990Z",
+  "aggiornato_il": "2026-12-26T13:59:41.552379Z",
   "sentiment": {
     "punteggio": 95.0,
     "semaforo": "verde",
@@ -135,18 +135,28 @@
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html"
+      "titolo": "Dal 1 gennaio obbligo telelettura per riscaldamento centralizzato condomini",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Urso incontra Cappellano, impegno per ricollocare i precari di Mirafiori",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html"
+      "titolo": "In Italia 77,1% cittadini vive in casa di proprietà, quasi 5 punti in più dal 2019",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html"
     },
     {
       "fonte": "ANSA Economia",
-      "titolo": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html"
+      "titolo": "Da gennaio nuove norme per banche extra Ue in Italia, dovranno aprire una succursale",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html"
+    },
+    {
+      "fonte": "ANSA Economia",
+      "titolo": "Cia, sos agrumi, dal campo alla tavola i prezzi salgono di cinque volte",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html"
+    },
+    {
+      "fonte": "ANSA Economia",
+      "titolo": "Cgia, meno imprese in sofferenza ma il problema usura non è superato",
+      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html"
     }
   ]
 }
